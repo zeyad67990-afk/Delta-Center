@@ -21,7 +21,7 @@ body{font-family:var(--font-ar);background:#fff;min-height:100vh;direction:rtl}
 body.en{direction:ltr;font-family:var(--font-en)}
 
 /* ══ NAV ══ */
-nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,0.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(0,0,0,0.06);box-shadow:0 2px 16px rgba(0,0,0,0.06);transition:all .4s ease}
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,0.85);backdrop-filter:blur(14px);border-bottom:1px solid rgba(0,0,0,0.06);box-shadow:0 2px 16px rgba(0,0,0,0.06);transition:all .4s ease}
 nav.scrolled{background:rgba(255,255,255,0.97);box-shadow:0 4px 24px rgba(0,0,0,0.1)}
 .nav-inner{max-width:1300px;margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;height:72px;gap:1rem}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
@@ -29,7 +29,7 @@ nav.scrolled{background:rgba(255,255,255,0.97);box-shadow:0 4px 24px rgba(0,0,0,
 .logo:hover img{transform:scale(1.08) rotate(-3deg)}
 .logo-text{display:flex;flex-direction:column;line-height:1.2}
 .logo-text .main{font-size:1rem;font-weight:700;color:var(--text)}
-.logo-text .sub{font-size:.72rem;font-weight:600;color:var(--accent);letter-spacing:.03em}
+.logo-text .sub{font-size:.72rem;font-weight:600;color:var(--accent)}
 .nav-links{display:flex;align-items:center;list-style:none;gap:.1rem;flex:1;justify-content:center}
 .nav-links li a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 13px;border-radius:var(--radius);text-decoration:none;color:var(--text-muted);font-size:.75rem;font-weight:600;position:relative;transition:all .3s cubic-bezier(.34,1.56,.64,1);overflow:hidden}
 .nav-links li a .icon{font-size:1.05rem;transition:transform .3s ease,color .3s ease}
@@ -42,19 +42,15 @@ nav.scrolled{background:rgba(255,255,255,0.97);box-shadow:0 4px 24px rgba(0,0,0,
 .nav-links li a .ripple{position:absolute;border-radius:50%;background:var(--accent-glow);transform:scale(0);animation:ripple .5s ease-out;pointer-events:none;width:80px;height:80px;margin-top:-40px;margin-left:-40px}
 @keyframes ripple{to{transform:scale(3);opacity:0}}
 .nav-right{display:flex;align-items:center;gap:.75rem;flex-shrink:0}
-
-/* ══ LANG SWITCH ══ */
 .lang-switch{position:relative;display:flex;align-items:center}
 .lang-switch input{display:none}
 .lang-switch label{display:flex;align-items:center;gap:6px;background:#f0fffe;border:1.5px solid rgba(0,168,150,.3);border-radius:50px;padding:4px 6px;cursor:pointer;user-select:none;transition:all .3s ease}
 .lang-switch label:hover{border-color:var(--accent);box-shadow:0 0 0 3px rgba(0,168,150,.1)}
-.ls-ar,.ls-en{font-size:.75rem;font-weight:800;color:var(--text-muted);padding:4px 10px;border-radius:50px;transition:all .3s ease;letter-spacing:.03em;line-height:1}
+.ls-ar,.ls-en{font-size:.75rem;font-weight:800;color:var(--text-muted);padding:4px 10px;border-radius:50px;transition:all .3s ease;line-height:1}
 .ls-ball{width:4px;height:20px;background:rgba(0,168,150,.25);border-radius:2px}
 .lang-switch input:not(:checked)~label .ls-ar{background:var(--accent);color:#fff;box-shadow:0 2px 8px var(--accent-glow)}
-.lang-switch input:not(:checked)~label .ls-en{color:var(--text-muted)}
 .lang-switch input:checked~label .ls-en{background:var(--accent);color:#fff;box-shadow:0 2px 8px var(--accent-glow)}
 .lang-switch input:checked~label .ls-ar{color:var(--text-muted)}
-
 .cta-btn{display:flex;align-items:center;gap:7px;padding:9px 18px;background:var(--accent);color:#fff;border:none;border-radius:50px;font-size:.8rem;font-weight:700;cursor:pointer;text-decoration:none;font-family:inherit;transition:all .3s ease;box-shadow:0 4px 14px var(--accent-glow);position:relative;overflow:hidden}
 .cta-btn::before{content:'';position:absolute;inset:0;background:rgba(255,255,255,.15);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
 .cta-btn:hover::before{transform:scaleX(1)}
@@ -79,7 +75,7 @@ nav.scrolled{background:rgba(255,255,255,0.97);box-shadow:0 4px 24px rgba(0,0,0,
 
 /* ══ HERO ══ */
 .hero{min-height:100vh;padding-top:72px;display:flex;align-items:center;background:#fff;position:relative;overflow:hidden}
-.hero-inner{max-width:1300px;margin:0 auto;padding:3rem 2rem;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem;width:100%;position:relative;z-index:2}
+.hero-inner{max-width:1300px;margin:0 auto;padding:3rem 2rem;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem;width:100%}
 .hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--accent-light);color:var(--accent);border:1px solid rgba(0,168,150,.3);padding:6px 16px;border-radius:50px;font-size:.8rem;font-weight:700;margin-bottom:1.5rem;animation:fadeSlideDown .7s ease forwards}
 .hero-title{font-size:clamp(2rem,4vw,3rem);font-weight:800;color:var(--text);line-height:1.25;margin-bottom:1.2rem;animation:fadeSlideDown .8s ease .1s both}
 body.en .hero-title{font-family:var(--font-en);font-size:clamp(1.8rem,3.5vw,2.8rem)}
@@ -110,6 +106,15 @@ body.en .hero-title{font-family:var(--font-en);font-size:clamp(1.8rem,3.5vw,2.8r
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @keyframes fadeSlideDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}
 @keyframes fadeSlideUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+/* ══ SECTION SHARED ══ */
+.sec-label span{font-size:.75rem;font-weight:800;color:var(--accent);letter-spacing:.18em;text-transform:uppercase;position:relative;display:inline-block;padding-bottom:8px}
+.sec-label span::after{content:'';position:absolute;bottom:0;left:0;width:36px;height:3px;background:var(--accent);border-radius:2px}
+.sec-label.center{text-align:center}
+.sec-label.center span::after{left:50%;transform:translateX(-50%)}
+.sec-title{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;color:var(--text);margin-bottom:.8rem;line-height:1.3}
+body.en .sec-title{font-family:var(--font-en)}
+.sec-sub{font-size:.95rem;color:var(--text-muted);line-height:1.7}
 
 /* ══ ABOUT ══ */
 .about-section{background:#F4F7F9;padding:5rem 1.5rem;scroll-margin-top:72px}
@@ -143,12 +148,6 @@ body.en .about-title{font-family:var(--font-en)}
 .services-section{background:#fff;padding:5rem 1.5rem;scroll-margin-top:72px}
 .services-inner{max-width:1100px;margin:0 auto}
 .services-head{margin-bottom:3rem}
-.srv-label{margin-bottom:.8rem}
-.srv-label span{font-size:.75rem;font-weight:800;color:var(--accent);letter-spacing:.18em;text-transform:uppercase;position:relative;display:inline-block;padding-bottom:8px}
-.srv-label span::after{content:'';position:absolute;bottom:0;left:0;width:36px;height:3px;background:var(--accent);border-radius:2px}
-.srv-title{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;color:var(--text);margin-bottom:.8rem;line-height:1.3}
-body.en .srv-title{font-family:var(--font-en)}
-.srv-sub{font-size:.95rem;color:var(--text-muted);line-height:1.7;max-width:520px}
 .srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .srv-card{background:#fff;border:1.5px solid rgba(0,0,0,0.08);border-radius:18px;padding:1.8rem 1.5rem;display:flex;flex-direction:column;gap:.9rem;transition:all .3s cubic-bezier(.34,1.56,.64,1)}
 .srv-card:hover{border-color:var(--accent);box-shadow:0 8px 32px rgba(0,168,150,.12);transform:translateY(-5px)}
@@ -163,72 +162,144 @@ body.en .srv-card-title{font-family:var(--font-en)}
 .sc-arr{font-size:.75rem}
 body.en .sc-arr{transform:rotate(180deg)}
 
-/* ══ MODAL ══ */
-.modal-overlay{position:fixed;inset:0;z-index:9000;background:rgba(10,20,30,.65);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:1rem;opacity:0;pointer-events:none;transition:opacity .35s ease}
-.modal-overlay.open{opacity:1;pointer-events:all}
-.modal-box{background:#fff;border-radius:24px;width:100%;max-width:720px;max-height:90vh;overflow-y:auto;position:relative;transform:translateY(40px) scale(.96);transition:transform .4s cubic-bezier(.34,1.56,.64,1);scrollbar-width:thin;scrollbar-color:var(--accent) #f0fffe}
-.modal-overlay.open .modal-box{transform:translateY(0) scale(1)}
-.modal-close{position:absolute;top:14px;right:16px;z-index:10;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);color:#fff;font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s ease}
-.modal-close:hover{background:rgba(255,255,255,.3);transform:rotate(90deg)}
-.modal-header{border-radius:24px 24px 0 0;overflow:hidden}
-.modal-header-bg{position:relative;height:160px}
-.modal-header-content{position:absolute;inset:0;display:flex;align-items:center;gap:1.2rem;padding:0 2rem;z-index:2}
-.mh-icon{width:58px;height:58px;border-radius:16px;background:rgba(0,168,150,.25);border:1.5px solid rgba(0,168,150,.4);display:flex;align-items:center;justify-content:center;color:#00d4bf;font-size:1.6rem;flex-shrink:0}
-.mh-title{color:#fff;font-size:1.25rem;font-weight:800;margin-bottom:4px}
-.mh-sub{color:rgba(255,255,255,.7);font-size:.78rem;font-weight:600;letter-spacing:.04em}
-.modal-stats{display:flex;align-items:center;justify-content:space-around;padding:1.2rem 1.5rem;border-bottom:1px solid rgba(0,0,0,.07);background:#f8fffe}
-.ms-item{text-align:center}
-.ms-num{font-size:1.3rem;font-weight:800;color:var(--accent)}
-.ms-lbl{font-size:.68rem;color:var(--text-muted);font-weight:600;margin-top:2px}
-.ms-div{width:1px;height:36px;background:rgba(0,0,0,.1)}
-.modal-tabs{display:flex;gap:4px;padding:1rem 1.5rem 0;border-bottom:2px solid rgba(0,0,0,.07);overflow-x:auto;scrollbar-width:none}
-.modal-tabs::-webkit-scrollbar{display:none}
-.mtab{display:flex;align-items:center;gap:7px;padding:9px 16px;border:none;background:transparent;font-family:inherit;font-size:.82rem;font-weight:700;color:var(--text-muted);cursor:pointer;border-radius:10px 10px 0 0;border-bottom:3px solid transparent;transition:all .25s ease;white-space:nowrap;margin-bottom:-2px}
-.mtab:hover{color:var(--accent);background:var(--accent-light)}
-.mtab.active{color:var(--accent);border-bottom-color:var(--accent);background:var(--accent-light)}
-.tab-panel{display:none;padding:1.5rem;animation:tabIn .3s ease}
-.tab-panel.active{display:block}
-@keyframes tabIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
-.tab-para{color:var(--text-muted);line-height:1.85;font-size:.92rem;margin-bottom:1.4rem}
-.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.info-card{border-radius:14px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:5px;transition:transform .25s ease}
-.info-card:hover{transform:translateY(-3px)}
-.ic-green{background:#e8fdf9}.ic-blue{background:#eef4ff}.ic-teal{background:#e0f7f5}.ic-navy{background:#eef2ff}
-.ic-icon{font-size:1.2rem;margin-bottom:4px}
-.ic-green .ic-icon{color:#00A896}.ic-blue .ic-icon{color:#3b7dd8}.ic-teal .ic-icon{color:#00897b}.ic-navy .ic-icon{color:#5c6bc0}
-.ic-title{font-size:.7rem;font-weight:800;color:var(--text-muted);letter-spacing:.05em}
-.ic-val{font-size:.88rem;font-weight:700;color:var(--text)}
-.m-services-list{display:flex;flex-direction:column;gap:10px}
-.m-srv-item{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:14px;border:1px solid rgba(0,0,0,.07);transition:all .25s ease}
-.m-srv-item:hover{border-color:var(--accent);background:#f0fffe;transform:translateX(-4px)}
-body.en .m-srv-item:hover{transform:translateX(4px)}
-.m-srv-icon{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
-.m-srv-name{font-size:.9rem;font-weight:700;color:var(--text)}
-.m-srv-desc{font-size:.75rem;color:var(--text-muted);margin-top:2px}
-.m-srv-badge{margin-right:auto;background:var(--accent-light);color:var(--accent);font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:50px;white-space:nowrap;flex-shrink:0}
-body.en .m-srv-badge{margin-left:auto;margin-right:0}
-.team-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.team-card{border-radius:16px;border:1px solid rgba(0,0,0,.08);padding:1.2rem;text-align:center;transition:all .3s ease}
-.team-card:hover{border-color:var(--accent);transform:translateY(-4px);box-shadow:0 8px 24px var(--accent-glow)}
-.team-avatar{width:56px;height:56px;border-radius:50%;color:#fff;font-size:1.4rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 10px}
-.team-name{font-size:.9rem;font-weight:700;color:var(--text)}
-.team-role{font-size:.72rem;color:var(--accent);font-weight:600;margin-top:3px}
-.team-exp{font-size:.68rem;color:var(--text-muted);margin-top:3px}
-.why-list{display:flex;flex-direction:column;gap:12px}
-.why-item{display:flex;align-items:flex-start;gap:14px;padding:14px 16px;border-radius:14px;border:1px solid rgba(0,0,0,.07);transition:all .25s ease}
-.why-item:hover{border-color:var(--accent);background:#f0fffe}
-.why-num{font-size:1.5rem;font-weight:800;color:rgba(0,168,150,.15);line-height:1;flex-shrink:0;min-width:32px}
-.why-icon{width:40px;height:40px;border-radius:10px;background:var(--accent-light);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;transition:all .3s ease}
-.why-item:hover .why-icon{background:var(--accent);color:#fff}
-.why-title{font-size:.9rem;font-weight:700;color:var(--text);margin-bottom:3px}
-.why-desc{font-size:.78rem;color:var(--text-muted);line-height:1.6}
-.modal-footer{display:flex;gap:10px;padding:1rem 1.5rem 1.5rem;border-top:1px solid rgba(0,0,0,.07)}
-.mf-btn-primary{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;background:var(--accent);color:#fff;border:none;border-radius:12px;font-family:inherit;font-size:.9rem;font-weight:700;cursor:pointer;box-shadow:0 4px 14px var(--accent-glow);transition:all .3s ease}
-.mf-btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 22px var(--accent-glow)}
-.mf-btn-outline{padding:12px 22px;background:transparent;border:1.5px solid rgba(0,0,0,.15);border-radius:12px;font-family:inherit;font-size:.9rem;font-weight:600;color:var(--text-muted);cursor:pointer;transition:all .3s ease}
-.mf-btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+/* ══ DOCTORS ══ */
+.doctors-section{background:#F4F7F9;padding:5rem 1.5rem;scroll-margin-top:72px}
+.doctors-inner{max-width:1200px;margin:0 auto}
+.doctors-head{margin-bottom:3rem}
+
+/* Chief card */
+.chief-card{background:#fff;border-radius:24px;padding:2.5rem;display:flex;align-items:center;gap:2rem;box-shadow:0 8px 40px rgba(0,0,0,.08);margin-bottom:2.5rem;border:2px solid var(--accent);position:relative;overflow:hidden;transition:all .3s ease}
+.chief-card::before{content:'';position:absolute;top:0;right:0;width:200px;height:200px;background:radial-gradient(circle,rgba(0,168,150,.1) 0%,transparent 70%);pointer-events:none}
+.chief-card:hover{box-shadow:0 16px 56px rgba(0,168,150,.2);transform:translateY(-3px)}
+.chief-crown{position:absolute;top:16px;right:16px;background:linear-gradient(135deg,#f6c90e,#e6a817);color:#fff;border-radius:50px;padding:5px 14px;font-size:.7rem;font-weight:800;display:flex;align-items:center;gap:5px}
+body.en .chief-crown{right:auto;left:16px}
+.chief-avatar{width:100px;height:100px;border-radius:50%;background:linear-gradient(135deg,#00C9B1,#00A896);display:flex;align-items:center;justify-content:center;color:#fff;font-size:2.2rem;font-weight:800;flex-shrink:0;box-shadow:0 8px 24px var(--accent-glow);border:4px solid #fff}
+.chief-info{}
+.chief-name{font-size:1.4rem;font-weight:800;color:var(--text);margin-bottom:4px}
+body.en .chief-name{font-family:var(--font-en)}
+.chief-role{font-size:.85rem;color:var(--accent);font-weight:700;margin-bottom:.8rem}
+.chief-desc{font-size:.85rem;color:var(--text-muted);line-height:1.7;max-width:500px}
+.chief-stats{display:flex;gap:1.5rem;margin-top:1rem}
+.cs-item{text-align:center}
+.cs-num{font-size:1.2rem;font-weight:800;color:var(--accent)}
+.cs-lbl{font-size:.68rem;color:var(--text-muted);font-weight:600}
+.chief-btn{margin-top:1.2rem;display:inline-flex;align-items:center;gap:8px;padding:10px 22px;background:var(--accent);color:#fff;border:none;border-radius:50px;font-size:.85rem;font-weight:700;cursor:pointer;font-family:inherit;text-decoration:none;box-shadow:0 4px 14px var(--accent-glow);transition:all .3s ease}
+.chief-btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px var(--accent-glow)}
+
+/* Doctor grid */
+.doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.doc-card{background:#fff;border-radius:20px;padding:2rem 1.5rem;text-align:center;border:1.5px solid rgba(0,0,0,.08);transition:all .3s cubic-bezier(.34,1.56,.64,1);display:flex;flex-direction:column;align-items:center;gap:.8rem}
+.doc-card:hover{border-color:var(--accent);box-shadow:0 10px 36px rgba(0,168,150,.14);transform:translateY(-5px)}
+.doc-avatar{width:80px;height:80px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.6rem;font-weight:800;margin-bottom:.3rem;transition:transform .3s ease;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.doc-card:hover .doc-avatar{transform:scale(1.08)}
+.doc-name{font-size:1rem;font-weight:800;color:var(--text)}
+body.en .doc-name{font-family:var(--font-en)}
+.doc-role{font-size:.75rem;color:var(--accent);font-weight:700}
+.doc-exp{font-size:.72rem;color:var(--text-muted);display:flex;align-items:center;gap:4px}
+.doc-exp i{font-size:.65rem;color:var(--accent)}
+.doc-divider{width:40px;height:2px;background:var(--accent-light);border-radius:2px;margin:.2rem 0}
+.doc-btn{display:inline-flex;align-items:center;gap:7px;padding:9px 20px;background:transparent;border:1.5px solid var(--accent);color:var(--accent);border-radius:50px;font-size:.78rem;font-weight:700;cursor:pointer;font-family:inherit;text-decoration:none;transition:all .3s ease;margin-top:.3rem}
+.doc-btn:hover{background:var(--accent);color:#fff;box-shadow:0 4px 14px var(--accent-glow)}
+
+/* ══ GALLERY / OUR WORK ══ */
+.gallery-section{background:#fff;padding:5rem 1.5rem;scroll-margin-top:72px}
+.gallery-inner{max-width:1100px;margin:0 auto}
+.gallery-head{margin-bottom:3rem}
+.gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ba-card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.08);border:1.5px solid rgba(0,0,0,.07);transition:all .3s ease}
+.ba-card:hover{box-shadow:0 12px 40px rgba(0,168,150,.15);transform:translateY(-4px)}
+.ba-header{display:grid;grid-template-columns:1fr 1fr;background:#f8fffe;border-bottom:1px solid rgba(0,0,0,.06)}
+.ba-label{padding:10px;text-align:center;font-size:.85rem;font-weight:800;letter-spacing:.08em}
+.ba-label.before{color:var(--text-muted);border-left:1px solid rgba(0,0,0,.06)}
+body.en .ba-label.before{border-left:none;border-right:1px solid rgba(0,0,0,.06)}
+.ba-label.after{color:var(--accent)}
+.ba-images{display:grid;grid-template-columns:1fr 1fr;min-height:220px}
+.ba-img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.ba-card:hover .ba-img{transform:scale(1.04)}
+.ba-divider-wrap{position:relative}
+.ba-divider-line{position:absolute;top:0;bottom:0;left:50%;width:2px;background:rgba(255,255,255,.8);z-index:2;transform:translateX(-50%)}
+
+/* ══ BLOG ══ */
+.blog-section{background:#F4F7F9;padding:5rem 1.5rem;scroll-margin-top:72px}
+.blog-inner{max-width:1100px;margin:0 auto}
+.blog-head{margin-bottom:3rem}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.blog-card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.07);border:1.5px solid rgba(0,0,0,.07);transition:all .3s ease;display:flex;flex-direction:column}
+.blog-card:hover{transform:translateY(-5px);box-shadow:0 12px 40px rgba(0,168,150,.14);border-color:var(--accent)}
+.blog-img-wrap{height:200px;overflow:hidden}
+.blog-img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.blog-card:hover .blog-img{transform:scale(1.06)}
+.blog-body{padding:1.4rem;display:flex;flex-direction:column;gap:.7rem;flex:1}
+.blog-tag{display:inline-block;background:var(--accent-light);color:var(--accent);font-size:.68rem;font-weight:800;padding:3px 10px;border-radius:50px;letter-spacing:.04em;width:fit-content}
+.blog-title{font-size:.95rem;font-weight:800;color:var(--text);line-height:1.45}
+body.en .blog-title{font-family:var(--font-en)}
+.blog-desc{font-size:.78rem;color:var(--text-muted);line-height:1.7;flex:1}
+.blog-link{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-size:.8rem;font-weight:700;text-decoration:none;margin-top:.5rem;transition:gap .3s ease}
+.blog-link:hover{gap:10px}
+
+/* ══ BOOKING ══ */
+.booking-section{background:#fff;padding:5rem 1.5rem;scroll-margin-top:72px}
+.booking-inner{max-width:1000px;margin:0 auto}
+.booking-head{text-align:center;margin-bottom:3rem}
+.booking-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:3rem;align-items:start}
+.booking-info{}
+.bi-title{font-size:1.5rem;font-weight:800;color:var(--text);margin-bottom:1rem;line-height:1.3}
+body.en .bi-title{font-family:var(--font-en)}
+.bi-desc{font-size:.9rem;color:var(--text-muted);line-height:1.8;margin-bottom:1.5rem}
+.bi-line{width:50px;height:3px;background:var(--accent);border-radius:2px;margin-bottom:1.5rem}
+.bi-contact{display:flex;flex-direction:column;gap:1rem}
+.bi-item{display:flex;flex-direction:column;gap:3px}
+.bi-item-label{font-size:.7rem;font-weight:800;color:var(--text-muted);text-transform:uppercase;letter-spacing:.08em}
+.bi-item-val{font-size:.95rem;font-weight:700;color:var(--text)}
+.bi-item-val a{color:var(--accent);text-decoration:none}
+.bi-item-val a:hover{text-decoration:underline}
+
+.booking-form{background:#E2E8F0;border-radius:20px;padding:2rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-group{display:flex;flex-direction:column;gap:6px}
+.form-group.full{grid-column:1/-1}
+.form-label{font-size:.78rem;font-weight:700;color:var(--text)}
+.form-input,.form-select,.form-textarea{width:100%;padding:11px 14px;border:1.5px solid rgba(0,0,0,.1);border-radius:10px;font-family:inherit;font-size:.88rem;color:var(--text);background:#fff;transition:all .3s ease;outline:none}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(0,168,150,.1)}
+.form-textarea{resize:vertical;min-height:100px}
+.form-select{cursor:pointer}
+.form-submit{width:100%;padding:13px;background:var(--accent);color:#fff;border:none;border-radius:12px;font-family:inherit;font-size:.95rem;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 4px 14px var(--accent-glow);transition:all .3s ease;margin-top:.5rem}
+.form-submit:hover{transform:translateY(-2px);box-shadow:0 8px 24px var(--accent-glow)}
+
+/* ══ FOOTER ══ */
+footer{background:var(--navy);color:#fff;padding:4rem 1.5rem 1.5rem}
+.footer-inner{max-width:1200px;margin:0 auto}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.footer-brand{}
+.footer-logo{display:flex;align-items:center;gap:10px;margin-bottom:1rem}
+.footer-logo img{height:44px;object-fit:contain;filter:brightness(0) invert(1) opacity(.9)}
+.footer-logo-text .main{font-size:.95rem;font-weight:700;color:#fff}
+.footer-logo-text .sub{font-size:.7rem;color:var(--accent)}
+.footer-desc{font-size:.82rem;color:rgba(255,255,255,.55);line-height:1.8;margin-bottom:1.2rem}
+.footer-socials{display:flex;gap:.6rem}
+.footer-social{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.6);font-size:.9rem;transition:all .3s ease;text-decoration:none}
+.footer-social:hover{background:var(--accent);color:#fff;transform:translateY(-2px)}
+.footer-col-title{font-size:.82rem;font-weight:800;color:#fff;letter-spacing:.06em;text-transform:uppercase;margin-bottom:1.2rem;position:relative;padding-bottom:10px}
+.footer-col-title::after{content:'';position:absolute;bottom:0;left:0;width:24px;height:2px;background:var(--accent);border-radius:2px}
+body.en .footer-col-title::after{right:0;left:auto}
+.footer-links{display:flex;flex-direction:column;gap:.6rem}
+.footer-links a{font-size:.82rem;color:rgba(255,255,255,.55);text-decoration:none;transition:all .3s ease;display:flex;align-items:center;gap:6px}
+.footer-links a::before{content:'›';color:var(--accent);font-size:1rem}
+.footer-links a:hover{color:#fff;padding-inline-start:4px}
+.footer-contact-items{display:flex;flex-direction:column;gap:.8rem}
+.fc-item{display:flex;align-items:flex-start;gap:10px}
+.fc-item i{color:var(--accent);font-size:.85rem;margin-top:2px;flex-shrink:0}
+.fc-item span{font-size:.82rem;color:rgba(255,255,255,.55);line-height:1.6}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.footer-copy{font-size:.78rem;color:rgba(255,255,255,.35)}
+.footer-copy span{color:var(--accent)}
 
 /* ══ RESPONSIVE ══ */
+@media(max-width:1000px){
+  .doc-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .booking-grid{grid-template-columns:1fr}
+}
 @media(max-width:900px){
   .nav-links{display:none}.cta-btn{display:none}.burger{display:flex}
   .hero-inner{grid-template-columns:1fr;text-align:center}
@@ -239,14 +310,18 @@ body.en .m-srv-badge{margin-left:auto;margin-right:0}
   .about-card{grid-template-columns:1fr}
   .about-img-wrap{min-height:240px}.about-text{padding:2rem 1.5rem}
   .srv-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery-grid{grid-template-columns:1fr}
+  .blog-grid{grid-template-columns:1fr}
+  .chief-card{flex-direction:column;text-align:center}
+  .chief-stats{justify-content:center}
 }
-@media(max-width:560px){
+@media(max-width:600px){
+  .doc-grid{grid-template-columns:1fr}
   .srv-grid{grid-template-columns:1fr}
-  .info-grid{grid-template-columns:1fr}
-  .team-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
   .nav-inner{padding:0 1rem}.logo img{height:40px}
   .hero-inner{padding:2rem 1rem}.hero-stats{gap:1.2rem}
-  .modal-stats{gap:.5rem}.ms-num{font-size:1rem}
 }
 nav.scrolled .nav-inner{height:60px}
 nav.scrolled .logo img{height:40px}
@@ -268,21 +343,17 @@ nav.scrolled .logo img{height:40px}
       <li><a href="#hero" class="active" onclick="setActive(this)"><i class="fa-solid fa-house icon"></i><span class="link-label">الرئيسية</span></a></li>
       <li><a href="#about" onclick="setActive(this);smoothScroll('about')"><i class="fa-solid fa-circle-info icon"></i><span class="link-label">من نحن</span></a></li>
       <li><a href="#services" onclick="setActive(this);smoothScroll('services')"><i class="fa-solid fa-tooth icon"></i><span class="link-label">خدماتنا</span></a></li>
-      <li><a href="#" onclick="setActive(this)"><i class="fa-solid fa-user-doctor icon"></i><span class="link-label">الأطباء</span></a></li>
-      <li><a href="#" onclick="setActive(this)"><i class="fa-solid fa-images icon"></i><span class="link-label">معرض الصور</span></a></li>
-      <li><a href="#" onclick="setActive(this)"><i class="fa-solid fa-newspaper icon"></i><span class="link-label">المقالات</span></a></li>
-      <li><a href="#" onclick="setActive(this)"><i class="fa-solid fa-phone icon"></i><span class="link-label">تواصل معنا</span></a></li>
+      <li><a href="#doctors" onclick="setActive(this);smoothScroll('doctors')"><i class="fa-solid fa-user-doctor icon"></i><span class="link-label">الأطباء</span></a></li>
+      <li><a href="#gallery" onclick="setActive(this);smoothScroll('gallery')"><i class="fa-solid fa-images icon"></i><span class="link-label">معرض الصور</span></a></li>
+      <li><a href="#blog" onclick="setActive(this);smoothScroll('blog')"><i class="fa-solid fa-newspaper icon"></i><span class="link-label">المقالات</span></a></li>
+      <li><a href="#booking" onclick="setActive(this);smoothScroll('booking')"><i class="fa-solid fa-phone icon"></i><span class="link-label">تواصل معنا</span></a></li>
     </ul>
     <div class="nav-right">
       <div class="lang-switch">
         <input type="checkbox" id="langCheck" onchange="setLang(this.checked?'en':'ar')">
-        <label for="langCheck">
-          <span class="ls-ar">ع</span>
-          <span class="ls-ball"></span>
-          <span class="ls-en">EN</span>
-        </label>
+        <label for="langCheck"><span class="ls-ar">ع</span><span class="ls-ball"></span><span class="ls-en">EN</span></label>
       </div>
-      <a href="#" class="cta-btn"><i class="fa-solid fa-calendar-plus"></i><span id="ctaText">احجز موعد</span></a>
+      <a href="#booking" class="cta-btn" onclick="smoothScroll('booking')"><i class="fa-solid fa-calendar-plus"></i><span id="ctaText">احجز موعد</span></a>
       <button class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -293,12 +364,12 @@ nav.scrolled .logo img{height:40px}
   <a href="#hero" class="active" onclick="mobileActive(this);toggleMenu()"><div class="m-icon"><i class="fa-solid fa-house"></i></div><span class="link-label">الرئيسية</span></a>
   <a href="#about" onclick="mobileActive(this);toggleMenu();smoothScroll('about')"><div class="m-icon"><i class="fa-solid fa-circle-info"></i></div><span class="link-label">من نحن</span></a>
   <a href="#services" onclick="mobileActive(this);toggleMenu();smoothScroll('services')"><div class="m-icon"><i class="fa-solid fa-tooth"></i></div><span class="link-label">خدماتنا</span></a>
-  <a href="#" onclick="mobileActive(this);toggleMenu()"><div class="m-icon"><i class="fa-solid fa-user-doctor"></i></div><span class="link-label">الأطباء</span></a>
-  <a href="#" onclick="mobileActive(this);toggleMenu()"><div class="m-icon"><i class="fa-solid fa-images"></i></div><span class="link-label">معرض الصور</span></a>
-  <a href="#" onclick="mobileActive(this);toggleMenu()"><div class="m-icon"><i class="fa-solid fa-newspaper"></i></div><span class="link-label">المقالات</span></a>
+  <a href="#doctors" onclick="mobileActive(this);toggleMenu();smoothScroll('doctors')"><div class="m-icon"><i class="fa-solid fa-user-doctor"></i></div><span class="link-label">الأطباء</span></a>
+  <a href="#gallery" onclick="mobileActive(this);toggleMenu();smoothScroll('gallery')"><div class="m-icon"><i class="fa-solid fa-images"></i></div><span class="link-label">معرض الصور</span></a>
+  <a href="#blog" onclick="mobileActive(this);toggleMenu();smoothScroll('blog')"><div class="m-icon"><i class="fa-solid fa-newspaper"></i></div><span class="link-label">المقالات</span></a>
   <div class="mobile-divider"></div>
-  <a href="#" onclick="mobileActive(this);toggleMenu()"><div class="m-icon"><i class="fa-solid fa-phone"></i></div><span class="link-label">تواصل معنا</span></a>
-  <button class="mobile-cta"><i class="fa-solid fa-calendar-plus"></i><span id="mobileCta">احجز موعد الآن</span></button>
+  <a href="#booking" onclick="mobileActive(this);toggleMenu();smoothScroll('booking')"><div class="m-icon"><i class="fa-solid fa-phone"></i></div><span class="link-label">تواصل معنا</span></a>
+  <button class="mobile-cta" onclick="toggleMenu();smoothScroll('booking')"><i class="fa-solid fa-calendar-plus"></i><span id="mobileCta">احجز موعد الآن</span></button>
 </div>
 
 <!-- ══ HERO ══ -->
@@ -309,7 +380,7 @@ nav.scrolled .logo img{height:40px}
       <h1 class="hero-title" id="heroTitle">ابتسامتك المثالية<br><span>تبدأ من هنا</span></h1>
       <p class="hero-desc" id="heroDesc">رعاية أسنان عالمية المستوى بلمسة إنسانية دافئة. من التنظيف الدوري حتى تجميل الابتسامة الكاملة — نحن معك في كل خطوة.</p>
       <div class="hero-btns">
-        <a href="#" class="btn-primary"><i class="fa-solid fa-calendar-plus"></i><span id="btn1Text">احجز موعدك الآن</span></a>
+        <a href="#booking" class="btn-primary" onclick="smoothScroll('booking')"><i class="fa-solid fa-calendar-plus"></i><span id="btn1Text">احجز موعدك الآن</span></a>
         <a href="#about" class="btn-outline" onclick="smoothScroll('about')"><i class="fa-solid fa-play"></i><span id="btn2Text">اعرف أكثر</span></a>
       </div>
       <div class="hero-stats">
@@ -340,18 +411,9 @@ nav.scrolled .logo img{height:40px}
         </svg>
         <img src="3b0b149195da030dd4df01f2d498cb43-removebg-preview (1).png" alt="سن" class="tooth-img">
       </div>
-      <div class="float-card fc-1">
-        <div class="fc-icon"><i class="fa-solid fa-star"></i></div>
-        <div><div class="fc-label" id="fc1Label">تقييم المرضى</div><div class="fc-val">4.9 ★★★★★</div></div>
-      </div>
-      <div class="float-card fc-2">
-        <div class="fc-icon"><i class="fa-solid fa-tooth"></i></div>
-        <div><div class="fc-label" id="fc2Label">عمليات ناجحة</div><div class="fc-val" id="fc2Val">+12,000 عملية</div></div>
-      </div>
-      <div class="float-card fc-3">
-        <div class="fc-icon"><i class="fa-solid fa-shield-halved"></i></div>
-        <div><div class="fc-label" id="fc3Label">معتمد دولياً</div><div class="fc-val">ISO 9001</div></div>
-      </div>
+      <div class="float-card fc-1"><div class="fc-icon"><i class="fa-solid fa-star"></i></div><div><div class="fc-label" id="fc1Label">تقييم المرضى</div><div class="fc-val">4.9 ★★★★★</div></div></div>
+      <div class="float-card fc-2"><div class="fc-icon"><i class="fa-solid fa-tooth"></i></div><div><div class="fc-label" id="fc2Label">عمليات ناجحة</div><div class="fc-val" id="fc2Val">+12,000 عملية</div></div></div>
+      <div class="float-card fc-3"><div class="fc-icon"><i class="fa-solid fa-shield-halved"></i></div><div><div class="fc-label" id="fc3Label">معتمد دولياً</div><div class="fc-val">ISO 9001</div></div></div>
     </div>
   </div>
 </section>
@@ -365,22 +427,10 @@ nav.scrolled .logo img{height:40px}
         <h2 class="about-title" id="aboutTitle">رعاية أسنان احترافية<br>بلمسة إنسانية دافئة.</h2>
         <p class="about-desc" id="aboutDesc">في مركز الدلتا، نؤمن بأن ابتسامتك تستحق الأفضل. نجمع بين أحدث تقنيات طب الأسنان وفريق متخصص ذو خبرة واسعة لنقدم لك ولعائلتك تجربة علاجية استثنائية في بيئة مريحة وآمنة.</p>
         <div class="about-features">
-          <div class="about-feat">
-            <div class="feat-icon-wrap"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-            <div><div class="feat-text-title" id="feat1t">معايير طبية عالمية</div><div class="feat-text-desc" id="feat1d">معتمدون على أعلى معايير السلامة والجودة الدولية ISO 9001</div></div>
-          </div>
-          <div class="about-feat">
-            <div class="feat-icon-wrap"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
-            <div><div class="feat-text-title" id="feat2t">مواعيد مرنة على مدار اليوم</div><div class="feat-text-desc" id="feat2d">متاحون السبت حتى الخميس من 9 صباحاً حتى 9 مساءً</div></div>
-          </div>
-          <div class="about-feat">
-            <div class="feat-icon-wrap"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-            <div><div class="feat-text-title" id="feat3t">فريق متخصص ومتمرس</div><div class="feat-text-desc" id="feat3d">أكثر من 6 أطباء متخصصين بخبرات تتراوح بين 8 و15 سنة</div></div>
-          </div>
-          <div class="about-feat">
-            <div class="feat-icon-wrap"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
-            <div><div class="feat-text-title" id="feat4t">أسعار شفافة بلا مفاجآت</div><div class="feat-text-desc" id="feat4d">خطة علاج واضحة ومفصّلة من أول يوم دون رسوم مخفية</div></div>
-          </div>
+          <div class="about-feat"><div class="feat-icon-wrap"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><div class="feat-text-title" id="feat1t">معايير طبية عالمية</div><div class="feat-text-desc" id="feat1d">معتمدون على أعلى معايير السلامة والجودة الدولية ISO 9001</div></div></div>
+          <div class="about-feat"><div class="feat-icon-wrap"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div><div class="feat-text-title" id="feat2t">مواعيد مرنة على مدار اليوم</div><div class="feat-text-desc" id="feat2d">متاحون السبت حتى الخميس من 9 صباحاً حتى 9 مساءً</div></div></div>
+          <div class="about-feat"><div class="feat-icon-wrap"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div><div class="feat-text-title" id="feat3t">فريق متخصص ومتمرس</div><div class="feat-text-desc" id="feat3d">أكثر من 6 أطباء متخصصين بخبرات تتراوح بين 8 و15 سنة</div></div></div>
+          <div class="about-feat"><div class="feat-icon-wrap"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="feat-text-title" id="feat4t">أسعار شفافة بلا مفاجآت</div><div class="feat-text-desc" id="feat4d">خطة علاج واضحة ومفصّلة من أول يوم دون رسوم مخفية</div></div></div>
         </div>
       </div>
       <div class="about-img-wrap">
@@ -395,127 +445,346 @@ nav.scrolled .logo img{height:40px}
 <section class="services-section" id="services">
   <div class="services-inner">
     <div class="services-head">
-      <div class="srv-label"><span id="srvLabel">خدماتنا</span></div>
-      <h2 class="srv-title" id="srvTitle">رعاية أسنان شاملة لجميع الأعمار</h2>
-      <p class="srv-sub" id="srvSub">اكتشف مجموعة خدماتنا الطبية المتكاملة المصممة لصحتك وراحتك</p>
+      <div class="sec-label" style="margin-bottom:.8rem"><span id="srvLabel">خدماتنا</span></div>
+      <h2 class="sec-title" id="srvTitle">رعاية أسنان شاملة لجميع الأعمار</h2>
+      <p class="sec-sub" id="srvSub">اكتشف مجموعة خدماتنا الطبية المتكاملة المصممة لصحتك وراحتك</p>
     </div>
     <div class="srv-grid">
-      <div class="srv-card">
-        <div class="srv-card-icon"><img src="Whats-1-removebg-preview.png" alt="تبييض الأسنان"></div>
-        <h3 class="srv-card-title" id="sc1t">تبييض الأسنان</h3>
-        <p class="srv-card-desc" id="sc1d">احصل على ابتسامة أكثر إشراقاً وبياضاً في جلسة واحدة بأحدث تقنيات التبييض.</p>
-        <a href="#" class="srv-card-link"><span id="sc1l">اعرف أكثر</span> <i class="fa-solid fa-arrow-left sc-arr"></i></a>
+      <div class="srv-card"><div class="srv-card-icon"><img src="Whats-1-removebg-preview.png" alt=""></div><h3 class="srv-card-title" id="sc1t">تبييض الأسنان</h3><p class="srv-card-desc" id="sc1d">احصل على ابتسامة أكثر إشراقاً وبياضاً في جلسة واحدة بأحدث تقنيات التبييض.</p><a href="#" class="srv-card-link" onclick="openSrv(event,0)"><span id="sc1l"></span> <i class="fa-solid fa-arrow-left sc-arr"></i></a></div>
+      <div class="srv-card"><div class="srv-card-icon"><img src="whats-2-removebg-preview.png" alt=""></div><h3 class="srv-card-title" id="sc2t">تقويم الأسنان</h3><p class="srv-card-desc" id="sc2d">حلول تقويم حديثة تشمل التقويم الشفاف والتقليدي لابتسامة مثالية ومستقيمة.</p><a href="#" class="srv-card-link" onclick="openSrv(event,1)"><span id="sc2l"></span> <i class="fa-solid fa-arrow-left sc-arr"></i></a></div>
+      <div class="srv-card"><div class="srv-card-icon"><img src="whats-3-removebg-preview.png" alt=""></div><h3 class="srv-card-title" id="sc3t">زراعة الأسنان</h3><p class="srv-card-desc" id="sc3d">حلول زراعة دائمة وطبيعية المظهر بمعدلات نجاح عالية وضمان مدى الحياة.</p><a href="#" class="srv-card-link" onclick="openSrv(event,2)"><span id="sc3l"></span> <i class="fa-solid fa-arrow-left sc-arr"></i></a></div>
+      <div class="srv-card"><div class="srv-card-icon"><img src="whats-4-removebg-preview.png" alt=""></div><h3 class="srv-card-title" id="sc4t">طب أسنان الأطفال</h3><p class="srv-card-desc" id="sc4d">رعاية لطيفة وودية لأسنان أطفالك في بيئة مريحة ومحببة تجعل الزيارة ممتعة.</p><a href="#" class="srv-card-link" onclick="openSrv(event,3)"><span id="sc4l"></span> <i class="fa-solid fa-arrow-left sc-arr"></i></a></div>
+      <div class="srv-card"><div class="srv-card-icon"><img src="whats-5-removebg-preview.png" alt=""></div><h3 class="srv-card-title" id="sc5t">علاج العصب</h3><p class="srv-card-desc" id="sc5d">علاج ترميمي خالٍ من الألم للحفاظ على أسنانك التالفة وتخفيف آلام الضرس.</p><a href="#" class="srv-card-link" onclick="openSrv(event,4)"><span id="sc5l"></span> <i class="fa-solid fa-arrow-left sc-arr"></i></a></div>
+      <div class="srv-card"><div class="srv-card-icon"><img src="whats-6-removebg-preview.png" alt=""></div><h3 class="srv-card-title" id="sc6t">تنظيف الأسنان</h3><p class="srv-card-desc" id="sc6d">تنظيف وتلميع احترافي لإزالة الجير والبكتيريا والوقاية من أمراض اللثة.</p><a href="#" class="srv-card-link" onclick="openSrv(event,5)"><span id="sc6l"></span> <i class="fa-solid fa-arrow-left sc-arr"></i></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ DOCTORS ══ -->
+<section class="doctors-section" id="doctors">
+  <div class="doctors-inner">
+    <div class="doctors-head">
+      <div class="sec-label" style="margin-bottom:.8rem"><span id="docLabel">أطباؤنا</span></div>
+      <h2 class="sec-title" id="docTitle">أطباء يمكنك الوثوق بهم</h2>
+      <p class="sec-sub" id="docSub">فريق من أمهر الأطباء المتخصصين لرعاية ابتسامتك</p>
+    </div>
+
+    <!-- Chief -->
+    <div class="chief-card">
+      <div class="chief-crown"><i class="fa-solid fa-crown"></i> <span id="chiefBadge">مدير المركز</span></div>
+      <div class="chief-avatar">س</div>
+      <div class="chief-info">
+        <div class="chief-name" id="chiefName">د. سيد</div>
+        <div class="chief-role" id="chiefRole">مدير مركز الدلتا لطب الأسنان</div>
+        <div class="chief-desc" id="chiefDesc">طبيب أسنان استشاري بخبرة تمتد لأكثر من 30 عامًا، متخصص في تركيبات الأسنان بجميع أنواعها والحالات المتطورة في علاج قنوات العصب. يقود فريقًا متكاملًا من المتخصصين لتقديم أعلى مستويات الرعاية الطبية.</div>
+        <div class="chief-stats">
+          <div class="cs-item"><div class="cs-num">30+</div><div class="cs-lbl" id="cslbl1">سنة خبرة</div></div>
+          <div class="cs-item"><div class="cs-num">+5K</div><div class="cs-lbl" id="cslbl2">مريض</div></div>
+          <div class="cs-item"><div class="cs-num">ISO</div><div class="cs-lbl" id="cslbl3">معتمد</div></div>
+        </div>
+        <a href="#booking" class="chief-btn" onclick="smoothScroll('booking')">
+          <i class="fa-brands fa-whatsapp"></i> <span id="chiefBtn">تواصل الآن</span>
+        </a>
       </div>
-      <div class="srv-card">
-        <div class="srv-card-icon"><img src="whats-2-removebg-preview.png" alt="تقويم الأسنان"></div>
-        <h3 class="srv-card-title" id="sc2t">تقويم الأسنان</h3>
-        <p class="srv-card-desc" id="sc2d">حلول تقويم حديثة تشمل التقويم الشفاف والتقليدي لابتسامة مثالية ومستقيمة.</p>
-        <a href="#" class="srv-card-link"><span id="sc2l">اعرف أكثر</span> <i class="fa-solid fa-arrow-left sc-arr"></i></a>
+    </div>
+
+    <!-- 5 doctors -->
+    <div class="doc-grid">
+      <div class="doc-card">
+        <div class="doc-avatar" style="background:linear-gradient(135deg,#22a06b,#1a8057)">ع</div>
+        <div class="doc-name" id="d4n">د. عبدالرحمن الطويل</div>
+        <div class="doc-role" id="d4r">أخصائي زراعة الأسنان وجراحة الوجه والفكين</div>
+        <div class="doc-divider"></div>
+        <div class="doc-exp"><i class="fa-solid fa-briefcase-medical"></i><span id="d4e">زراعة وجراحة الفكين</span></div>
+        <a href="#booking" class="doc-btn" onclick="smoothScroll('booking')"><i class="fa-brands fa-whatsapp"></i><span id="d4b">تواصل الآن</span></a>
       </div>
-      <div class="srv-card">
-        <div class="srv-card-icon"><img src="whats-3-removebg-preview.png" alt="زراعة الأسنان"></div>
-        <h3 class="srv-card-title" id="sc3t">زراعة الأسنان</h3>
-        <p class="srv-card-desc" id="sc3d">حلول زراعة دائمة وطبيعية المظهر بمعدلات نجاح عالية وضمان مدى الحياة.</p>
-        <a href="#" class="srv-card-link"><span id="sc3l">اعرف أكثر</span> <i class="fa-solid fa-arrow-left sc-arr"></i></a>
+      <div class="doc-card">
+        <div class="doc-avatar" style="background:linear-gradient(135deg,#3b7dd8,#2563c4)">ع</div>
+        <div class="doc-name" id="d5n">د. عبدالله خليل</div>
+        <div class="doc-role" id="d5r">أخصائي تقويم الأسنان وتقويم بروز الفكين</div>
+        <div class="doc-divider"></div>
+        <div class="doc-exp"><i class="fa-solid fa-briefcase-medical"></i><span id="d5e">تقويم أسنان وفكين</span></div>
+        <a href="#booking" class="doc-btn" onclick="smoothScroll('booking')"><i class="fa-brands fa-whatsapp"></i><span id="d5b">تواصل الآن</span></a>
       </div>
-      <div class="srv-card">
-        <div class="srv-card-icon"><img src="whats-4-removebg-preview.png" alt="طب أسنان الأطفال"></div>
-        <h3 class="srv-card-title" id="sc4t">طب أسنان الأطفال</h3>
-        <p class="srv-card-desc" id="sc4d">رعاية لطيفة وودية لأسنان أطفالك في بيئة مريحة ومحببة تجعل الزيارة ممتعة.</p>
-        <a href="#" class="srv-card-link"><span id="sc4l">اعرف أكثر</span> <i class="fa-solid fa-arrow-left sc-arr"></i></a>
+      <div class="doc-card">
+        <div class="doc-avatar" style="background:linear-gradient(135deg,#9b59b6,#7c5cbf)">م</div>
+        <div class="doc-name" id="d2n">د. مريم </div>
+        <div class="doc-role" id="d2r">أخصائية طب أسنان الأطفال</div>
+        <div class="doc-divider"></div>
+        <div class="doc-exp"><i class="fa-solid fa-briefcase-medical"></i><span id="d2e">طب أسنان الأطفال</span></div>
+        <a href="#booking" class="doc-btn" onclick="smoothScroll('booking')"><i class="fa-brands fa-whatsapp"></i><span id="d2b">تواصل الآن</span></a>
       </div>
-      <div class="srv-card">
-        <div class="srv-card-icon"><img src="whats-5-removebg-preview.png" alt="علاج العصب"></div>
-        <h3 class="srv-card-title" id="sc5t">علاج العصب</h3>
-        <p class="srv-card-desc" id="sc5d">علاج ترميمي خالٍ من الألم للحفاظ على أسنانك التالفة وتخفيف آلام الضرس.</p>
-        <a href="#" class="srv-card-link"><span id="sc5l">اعرف أكثر</span> <i class="fa-solid fa-arrow-left sc-arr"></i></a>
+      <div class="doc-card">
+        <div class="doc-avatar" style="background:linear-gradient(135deg,#e05c30,#c44a20)">ش</div>
+        <div class="doc-name" id="d3n">د. شيماء</div>
+        <div class="doc-role" id="d3r">أخصائية الحشو وعلاج العصب</div>
+        <div class="doc-divider"></div>
+        <div class="doc-exp"><i class="fa-solid fa-briefcase-medical"></i><span id="d3e">حشو عادي وحشو عصب</span></div>
+        <a href="#booking" class="doc-btn" onclick="smoothScroll('booking')"><i class="fa-brands fa-whatsapp"></i><span id="d3b">تواصل الآن</span></a>
       </div>
-      <div class="srv-card">
-        <div class="srv-card-icon"><img src="whats-6-removebg-preview.png" alt="تنظيف الأسنان"></div>
-        <h3 class="srv-card-title" id="sc6t">تنظيف الأسنان</h3>
-        <p class="srv-card-desc" id="sc6d">تنظيف وتلميع احترافي لإزالة الجير والبكتيريا والوقاية من أمراض اللثة.</p>
-        <a href="#" class="srv-card-link"><span id="sc6l">اعرف أكثر</span> <i class="fa-solid fa-arrow-left sc-arr"></i></a>
+      <div class="doc-card">
+        <div class="doc-avatar" style="background:linear-gradient(135deg,#00C9B1,#00A896)">ع</div>
+        <div class="doc-name" id="d1n">د. عبير </div>
+        <div class="doc-role" id="d1r">طبيبة أسنان عام</div>
+        <div class="doc-divider"></div>
+        <div class="doc-exp"><i class="fa-solid fa-briefcase-medical"></i><span id="d1e">طب أسنان عام</span></div>
+        <a href="#booking" class="doc-btn" onclick="smoothScroll('booking')"><i class="fa-brands fa-whatsapp"></i><span id="d1b">تواصل الآن</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══ MODAL ══ -->
-<div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
-  <div class="modal-box">
-    <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
-    <div class="modal-header">
-      <div class="modal-header-bg">
-        <svg viewBox="0 0 800 220" preserveAspectRatio="none" style="width:100%;height:100%;position:absolute;inset:0">
-          <defs><radialGradient id="mhg" cx="30%" cy="50%" r="70%"><stop offset="0%" stop-color="#00C9B1" stop-opacity=".35"/><stop offset="100%" stop-color="#00A896" stop-opacity="0"/></radialGradient></defs>
-          <rect width="800" height="220" fill="#0D1B2A"/>
-          <rect width="800" height="220" fill="url(#mhg)"/>
-          <circle cx="700" cy="30" r="90" fill="#00A896" fill-opacity=".07"/>
-          <circle cx="60" cy="190" r="60" fill="#00A896" fill-opacity=".06"/>
-          <circle cx="700" cy="30" r="120" fill="none" stroke="#00A896" stroke-width=".8" stroke-opacity=".15" stroke-dasharray="6 5"/>
-        </svg>
-        <div class="modal-header-content">
-          <div class="mh-icon"><i class="fa-solid fa-tooth"></i></div>
-          <div><h2 class="mh-title" id="mhTitle">مركز الدلتا لطب الأسنان</h2><p class="mh-sub" id="mhSub">رعاية متكاملة · تقنيات حديثة · فريق متخصص</p></div>
+<!-- ══ GALLERY ══ -->
+<section class="gallery-section" id="gallery">
+  <div class="gallery-inner">
+    <div class="gallery-head">
+      <div class="sec-label" style="margin-bottom:.8rem"><span id="galLabel">أعمالنا</span></div>
+      <h2 class="sec-title" id="galTitle">ابتسامات حقيقية، نتائج حقيقية</h2>
+      <p class="sec-sub" id="galSub">شاهد التحول المذهل قبل وبعد علاج أسنانك في مركزنا</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="ba-card">
+        <div class="ba-header">
+          <div class="ba-label before" id="gBefore1">قبل</div>
+          <div class="ba-label after" id="gAfter1">بعد</div>
+        </div>
+        <div class="ba-images ba-divider-wrap">
+          <div class="ba-divider-line"></div>
+          <img src="istockphoto-1507241172-1024x1024 1.jpg" alt="قبل" class="ba-img" style="clip-path:inset(0 50% 0 0)">
+          <img src="istockphoto-1507241172-1024x1024 1.jpg" alt="بعد" class="ba-img" style="filter:brightness(1.1) saturate(1.2);clip-path:inset(0 0 0 50%)">
+        </div>
+      </div>
+      <div class="ba-card">
+        <div class="ba-header">
+          <div class="ba-label before" id="gBefore2">قبل</div>
+          <div class="ba-label after" id="gAfter2">بعد</div>
+        </div>
+        <div class="ba-images ba-divider-wrap">
+          <div class="ba-divider-line"></div>
+          <img src="istockphoto-1509003799-1024x1024 1.jpg" alt="قبل" class="ba-img" style="clip-path:inset(0 50% 0 0)">
+          <img src="istockphoto-1509003799-1024x1024 1.jpg" alt="بعد" class="ba-img" style="filter:brightness(1.15) saturate(1.25);clip-path:inset(0 0 0 50%)">
         </div>
       </div>
     </div>
-    <div class="modal-stats">
-      <div class="ms-item"><div class="ms-num">+5,000</div><div class="ms-lbl" id="ms1">مريض سعيد</div></div>
-      <div class="ms-div"></div>
-      <div class="ms-item"><div class="ms-num">15+</div><div class="ms-lbl" id="ms2">سنوات خبرة</div></div>
-      <div class="ms-div"></div>
-      <div class="ms-item"><div class="ms-num">6+</div><div class="ms-lbl" id="ms3">طبيب متخصص</div></div>
-      <div class="ms-div"></div>
-      <div class="ms-item"><div class="ms-num">4.9★</div><div class="ms-lbl" id="ms4">تقييم المرضى</div></div>
+  </div>
+</section>
+
+<!-- ══ BLOG ══ -->
+<section class="blog-section" id="blog">
+  <div class="blog-inner">
+    <div class="blog-head">
+      <div class="sec-label" style="margin-bottom:.8rem"><span id="blogLabel">مدونتنا</span></div>
+      <h2 class="sec-title" id="blogTitle">أحدث النصائح والأخبار الطبية</h2>
+      <p class="sec-sub" id="blogSub">نشارك معك أهم المعلومات لصحة أسنان مثالية</p>
     </div>
-    <div class="modal-tabs">
-      <button class="mtab active" onclick="switchTab(this,'tab-about')"><i class="fa-solid fa-circle-info"></i><span id="t1">عن المركز</span></button>
-      <button class="mtab" onclick="switchTab(this,'tab-services')"><i class="fa-solid fa-tooth"></i><span id="t2">خدماتنا</span></button>
-      <button class="mtab" onclick="switchTab(this,'tab-team')"><i class="fa-solid fa-user-doctor"></i><span id="t3">فريقنا</span></button>
-      <button class="mtab" onclick="switchTab(this,'tab-why')"><i class="fa-solid fa-star"></i><span id="t4">لماذا نحن</span></button>
-    </div>
-    <div class="tab-panel active" id="tab-about">
-      <p class="tab-para" id="aboutPara">مركز الدلتا لطب الأسنان هو مؤسسة طبية رائدة تأسست منذ أكثر من 15 عامًا في قلب المدينة. نسعى دومًا إلى تقديم تجربة علاجية استثنائية تجمع بين الدقة الطبية والراحة الكاملة للمريض.</p>
-      <div class="info-grid">
-        <div class="info-card ic-green"><i class="fa-solid fa-location-dot ic-icon"></i><div class="ic-title" id="ic1t">الموقع</div><div class="ic-val" id="ic1v">طنطا، محافظة الغربية</div></div>
-        <div class="info-card ic-blue"><i class="fa-solid fa-clock ic-icon"></i><div class="ic-title" id="ic2t">ساعات العمل</div><div class="ic-val" id="ic2v">السبت – الخميس: 9ص – 9م</div></div>
-        <div class="info-card ic-teal"><i class="fa-solid fa-phone ic-icon"></i><div class="ic-title" id="ic3t">تواصل معنا</div><div class="ic-val" id="ic3v">010 0000 0000</div></div>
-        <div class="info-card ic-navy"><i class="fa-solid fa-award ic-icon"></i><div class="ic-title" id="ic4t">الاعتماد</div><div class="ic-val" id="ic4v">معتمد دولياً ISO 9001</div></div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="blog-img-wrap"><img src="national-cancer-institute-7K6vUxfxM24-unsplash.jpg" alt="" class="blog-img"></div>
+        <div class="blog-body">
+          <span class="blog-tag" id="bt1">نصائح يومية</span>
+          <div class="blog-title" id="bn1">5 عادات يومية لأسنان أكثر صحة وإشراقاً</div>
+          <div class="blog-desc" id="bd1">اكتشف عادات بسيطة يمكنك ممارستها يومياً في المنزل لحماية أسنانك من التلف والحفاظ على ابتسامة مشرقة وصحية.</div>
+          <a href="#" class="blog-link" onclick="openBlog(event,0)"><span id="bl1">اقرأ المزيد</span> <i class="fa-solid fa-arrow-left sc-arr"></i></a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img-wrap"><img src="geniova-technologies-irPpXQF5bSI-unsplash.jpg" alt="" class="blog-img"></div>
+        <div class="blog-body">
+          <span class="blog-tag" id="bt2">تقويم الأسنان</span>
+          <div class="blog-title" id="bn2">الفينير الشفاف مقابل التقويم التقليدي: أيهما أفضل؟</div>
+          <div class="blog-desc" id="bd2">مقارنة شاملة بين الخيارين لمساعدتك في اتخاذ القرار الأمثل لأسنانك وميزانيتك وأسلوب حياتك.</div>
+          <a href="#" class="blog-link" onclick="openBlog(event,1)"><span id="bl2">اقرأ المزيد</span> <i class="fa-solid fa-arrow-left sc-arr"></i></a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img-wrap"><img src="vantage-point-photographers-Rx3hQk-d6F8-unsplash.jpg" alt="" class="blog-img"></div>
+        <div class="blog-body">
+          <span class="blog-tag" id="bt3">أسنان الأطفال</span>
+          <div class="blog-title" id="bn3">دليل الآباء لحماية أسنان أطفالهم من التسوس</div>
+          <div class="blog-desc" id="bd3">نصائح طبية وأساليب مثبتة لمساعدة أطفالك على حب تنظيف أسنانهم وحمايتها من التلف المبكر.</div>
+          <a href="#" class="blog-link" onclick="openBlog(event,2)"><span id="bl3">اقرأ المزيد</span> <i class="fa-solid fa-arrow-left sc-arr"></i></a>
+        </div>
       </div>
     </div>
-    <div class="tab-panel" id="tab-services">
-      <div class="m-services-list">
-        <div class="m-srv-item"><div class="m-srv-icon" style="background:#e8fdf9"><img src="Whats-1-removebg-preview.png" style="width:28px;height:28px;object-fit:contain"></div><div><div class="m-srv-name" id="ms1n">تبييض الأسنان</div><div class="m-srv-desc">نتائج فورية وآمنة بأحدث تقنية</div></div><div class="m-srv-badge">الأكثر طلبًا</div></div>
-        <div class="m-srv-item"><div class="m-srv-icon" style="background:#eef4ff"><img src="whats-2-removebg-preview.png" style="width:28px;height:28px;object-fit:contain"></div><div><div class="m-srv-name" id="ms2n">تقويم الأسنان</div><div class="m-srv-desc">تقليدي وشفاف (Invisalign)</div></div></div>
-        <div class="m-srv-item"><div class="m-srv-icon" style="background:#fff4f0"><img src="whats-3-removebg-preview.png" style="width:28px;height:28px;object-fit:contain"></div><div><div class="m-srv-name" id="ms3n">زراعة الأسنان</div><div class="m-srv-desc">حلول دائمة بضمان 10 سنوات</div></div></div>
-        <div class="m-srv-item"><div class="m-srv-icon" style="background:#f5f0ff"><img src="whats-4-removebg-preview.png" style="width:28px;height:28px;object-fit:contain"></div><div><div class="m-srv-name" id="ms4n">طب أسنان الأطفال</div><div class="m-srv-desc">بيئة ودية ومحببة للأطفال</div></div></div>
-        <div class="m-srv-item"><div class="m-srv-icon" style="background:#fff8e6"><img src="whats-5-removebg-preview.png" style="width:28px;height:28px;object-fit:contain"></div><div><div class="m-srv-name" id="ms5n">علاج العصب</div><div class="m-srv-desc">تنظيف عميق ومتابعة دورية</div></div></div>
-        <div class="m-srv-item"><div class="m-srv-icon" style="background:#f0fff4"><img src="whats-6-removebg-preview.png" style="width:28px;height:28px;object-fit:contain"></div><div><div class="m-srv-name" id="ms6n">تنظيف الأسنان</div><div class="m-srv-desc">تلميع احترافي وإزالة الجير</div></div></div>
-      </div>
+  </div>
+</section>
+
+<!-- ══ SERVICE MODAL ══ -->
+<div class="blog-overlay" id="srvOverlay" onclick="closeSrvModal(event)">
+  <div class="blog-modal" id="srvModal">
+    <button class="blog-modal-close" onclick="closeSrvModalDirect()"><i class="fa-solid fa-xmark"></i></button>
+    <div class="bm-img-wrap" style="height:160px;display:flex;align-items:center;justify-content:center;background:#f0fffe">
+      <img id="smImg" src="" alt="" style="height:130px;width:auto;object-fit:contain;filter:drop-shadow(0 8px 16px rgba(0,168,150,.2))">
     </div>
-    <div class="tab-panel" id="tab-team">
-      <div class="team-grid">
-        <div class="team-card"><div class="team-avatar" style="background:linear-gradient(135deg,#00C9B1,#00A896)">د</div><div class="team-name" id="dr1n">د. أحمد السيد</div><div class="team-role" id="dr1r">استشاري تجميل الأسنان</div><div class="team-exp" id="dr1e">15 سنة خبرة</div></div>
-        <div class="team-card"><div class="team-avatar" style="background:linear-gradient(135deg,#3b7dd8,#2563c4)">د</div><div class="team-name" id="dr2n">د. منى علي</div><div class="team-role" id="dr2r">أخصائية زراعة الأسنان</div><div class="team-exp" id="dr2e">12 سنة خبرة</div></div>
-        <div class="team-card"><div class="team-avatar" style="background:linear-gradient(135deg,#9b59b6,#7c5cbf)">د</div><div class="team-name" id="dr3n">د. محمد خالد</div><div class="team-role" id="dr3r">أخصائي تقويم الأسنان</div><div class="team-exp" id="dr3e">10 سنوات خبرة</div></div>
-        <div class="team-card"><div class="team-avatar" style="background:linear-gradient(135deg,#e05c30,#c44a20)">د</div><div class="team-name" id="dr4n">د. سارة حسن</div><div class="team-role" id="dr4r">أخصائية أسنان الأطفال</div><div class="team-exp" id="dr4e">8 سنوات خبرة</div></div>
-      </div>
-    </div>
-    <div class="tab-panel" id="tab-why">
-      <div class="why-list">
-        <div class="why-item"><div class="why-num">01</div><div class="why-icon"><i class="fa-solid fa-microscope"></i></div><div><div class="why-title" id="w1t">تقنيات متطورة</div><div class="why-desc" id="w1d">نستخدم أحدث الأجهزة والمعدات الطبية المعتمدة دولياً.</div></div></div>
-        <div class="why-item"><div class="why-num">02</div><div class="why-icon"><i class="fa-solid fa-hand-holding-heart"></i></div><div><div class="why-title" id="w2t">راحة المريض أولاً</div><div class="why-desc" id="w2d">بيئة مريحة وهادئة مصممة لتقليل القلق والتوتر.</div></div></div>
-        <div class="why-item"><div class="why-num">03</div><div class="why-icon"><i class="fa-solid fa-shield-halved"></i></div><div><div class="why-title" id="w3t">أسعار شفافة</div><div class="why-desc" id="w3d">لا رسوم مخفية — خطة علاج واضحة من أول يوم.</div></div></div>
-        <div class="why-item"><div class="why-num">04</div><div class="why-icon"><i class="fa-solid fa-calendar-check"></i></div><div><div class="why-title" id="w4t">مواعيد مرنة</div><div class="why-desc" id="w4d">حجز سهل وسريع عبر الهاتف أو الإنترنت على مدار اليوم.</div></div></div>
-      </div>
-    </div>
-    <div class="modal-footer">
-      <button class="mf-btn-primary" onclick="closeModal()"><i class="fa-solid fa-calendar-plus"></i><span id="mfBtn">احجز موعدك الآن</span></button>
-      <button class="mf-btn-outline" onclick="closeModal()"><span id="mfClose">إغلاق</span></button>
+    <div class="bm-body">
+      <span class="bm-tag" id="smTag"></span>
+      <h2 class="bm-title" id="smTitle"></h2>
+      <p style="font-size:.88rem;color:var(--text-muted);line-height:1.8;margin-bottom:1rem" id="smDesc"></p>
+      <div class="bm-content" id="smContent"></div>
+      <a href="#booking" class="btn-primary" style="margin-top:1.2rem;align-self:flex-start" onclick="closeSrvModalDirect();smoothScroll('booking')">
+        <i class="fa-solid fa-calendar-plus"></i>
+        <span id="smBtn">احجز موعدك الآن</span>
+      </a>
     </div>
   </div>
 </div>
+
+<!-- ══ BLOG MODAL ══ -->
+<div class="blog-overlay" id="blogOverlay" onclick="closeBlogModal(event)">
+  <div class="blog-modal" id="blogModal">
+    <button class="blog-modal-close" onclick="closeBlogModalDirect()"><i class="fa-solid fa-xmark"></i></button>
+    <div class="bm-img-wrap"><img id="bmImg" src="" alt="" class="bm-img"></div>
+    <div class="bm-body">
+      <span class="bm-tag" id="bmTag"></span>
+      <h2 class="bm-title" id="bmTitle"></h2>
+      <div class="bm-content" id="bmContent"></div>
+    </div>
+  </div>
+</div>
+
+<style>
+.blog-overlay{position:fixed;inset:0;z-index:9500;background:rgba(10,20,30,.7);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:1rem;opacity:0;pointer-events:none;transition:opacity .35s ease}
+.blog-overlay.open{opacity:1;pointer-events:all}
+.blog-modal{background:#fff;border-radius:24px;width:100%;max-width:680px;max-height:88vh;overflow-y:auto;position:relative;transform:translateY(40px) scale(.96);transition:transform .4s cubic-bezier(.34,1.56,.64,1);scrollbar-width:thin;scrollbar-color:var(--accent) #f0fffe}
+.blog-overlay.open .blog-modal{transform:translateY(0) scale(1)}
+.blog-modal-close{position:absolute;top:12px;right:12px;z-index:10;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.35);border:none;color:#fff;font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s ease}
+.blog-modal-close:hover{background:var(--accent);transform:rotate(90deg)}
+.bm-img-wrap{height:220px;overflow:hidden;border-radius:24px 24px 0 0}
+.bm-img{width:100%;height:100%;object-fit:cover}
+.bm-body{padding:1.8rem 2rem 2rem}
+.bm-tag{display:inline-block;background:var(--accent-light);color:var(--accent);font-size:.68rem;font-weight:800;padding:3px 12px;border-radius:50px;margin-bottom:.8rem}
+.bm-title{font-size:1.25rem;font-weight:800;color:var(--text);margin-bottom:1.2rem;line-height:1.4}
+body.en .bm-title{font-family:var(--font-en)}
+.bm-content{display:flex;flex-direction:column;gap:1rem}
+.bm-tip{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;border-radius:14px;background:#f8fffe;border:1px solid rgba(0,168,150,.1);transition:all .25s ease}
+.bm-tip:hover{border-color:var(--accent);background:var(--accent-light)}
+.bm-tip-num{width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-size:.85rem;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.bm-tip-title{font-size:.9rem;font-weight:700;color:var(--text);margin-bottom:3px}
+.bm-tip-desc{font-size:.78rem;color:var(--text-muted);line-height:1.6}
+@media(max-width:500px){.bm-body{padding:1.2rem 1.2rem 1.5rem}.bm-title{font-size:1.05rem}}
+</style>
+
+<!-- ══ BOOKING ══ -->
+<section class="booking-section" id="booking">
+  <div class="booking-inner">
+    <div class="booking-head">
+      <div class="sec-label center" style="margin-bottom:.8rem"><span id="bookLabel">احجز موعد</span></div>
+      <h2 class="sec-title" id="bookTitle">هل تحتاج مساعدة فورية؟</h2>
+    </div>
+    <div class="booking-grid">
+      <div class="booking-info">
+        <div class="bi-title" id="biTitle">تواصل معنا مباشرة</div>
+        <div class="bi-line"></div>
+        <p class="bi-desc" id="biDesc">فريقنا الطبي على استعداد للإجابة على جميع استفساراتك وحجز موعدك في أقرب وقت ممكن.</p>
+        <div class="bi-contact">
+          <div class="bi-item"><div class="bi-item-label" id="bil1">اتصل بنا</div><div class="bi-item-val"><a href="tel:+201140765347">+20 114 076 5347</a></div></div>
+          <div class="bi-item"><div class="bi-item-label" id="bil2">راسلنا</div><div class="bi-item-val"><a href="mailto:info@deltadentalcenter.com">info@deltadentalcenter.com</a></div></div>
+          <div class="bi-item"><div class="bi-item-label" id="bil3">ساعات العمل</div><div class="bi-item-val" id="biHours">السبت – الخميس: 9 ص – 9 م</div></div>
+          <div class="bi-item"><div class="bi-item-label" id="bil4">العنوان</div><div class="bi-item-val" id="biAddr">طنطا، محافظة الغربية</div></div>
+        </div>
+      </div>
+      <div class="booking-form">
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" id="fl1">الاسم الكامل</label>
+              <input class="form-input" id="fName" type="text" placeholder="مثال: أحمد محمد">
+            </div>
+            <div class="form-group">
+              <label class="form-label" id="fl2">رقم الهاتف</label>
+              <input class="form-input" id="fPhone" type="tel" placeholder="+20xxxxxxxxxx">
+            </div>
+          </div>
+          <div class="form-group full">
+            <label class="form-label" id="fl3">اختر الخدمة</label>
+            <select class="form-select" id="fService">
+              <option id="fso">اختر خدمة...</option>
+              <option id="fs1">تبييض الأسنان</option>
+              <option id="fs2">تقويم الأسنان</option>
+              <option id="fs3">زراعة الأسنان</option>
+              <option id="fs4">طب أسنان الأطفال</option>
+              <option id="fs5">علاج العصب</option>
+              <option id="fs6">تنظيف الأسنان</option>
+              <option id="fs7">حشو الأسنان</option>
+              <option id="fs8">تجميل الابتسامة</option>
+              <option id="fs9">علاج اللثة</option>
+              <option id="fs10">خلع الأسنان</option>
+              <option id="fs11">طقم الأسنان</option>
+              <option id="fs12">كشف</option>
+              <option id="fs13">تقويم بروز الفكين</option>
+              <option id="fs14">تركيبات الأسنان</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label class="form-label" id="fl4">ملاحظات إضافية (اختياري)</label>
+            <textarea class="form-textarea" id="fNotes" placeholder="اكتب أي طلبات خاصة أو أعراض هنا..."></textarea>
+          </div>
+          <button class="form-submit" onclick="sendWhatsApp()">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span id="fSubmit">إرسال الطلب الآن</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="WhatsApp_Image_2026-06-20_at_3.41.13_PM-removebg-preview.png" alt="logo">
+          <div class="footer-logo-text">
+            <div class="main" id="fLogoMain">مركز الدلتا</div>
+            <div class="sub" id="fLogoSub">لطب الأسنان</div>
+          </div>
+        </div>
+        <p class="footer-desc" id="fDesc">رعاية أسنان متكاملة واحترافية مصممة لصحة وراحة عائلتك في بيئة طبية آمنة وحديثة.</p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/share/1LMnyW8utS/" target="_blank" class="footer-social"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://wa.me/201140765347" target="_blank" class="footer-social"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title" id="fLink">روابط سريعة</div>
+        <div class="footer-links">
+          <a href="#hero" onclick="smoothScroll('hero')" id="fNav1">الرئيسية</a>
+          <a href="#about" onclick="smoothScroll('about')" id="fNav2">من نحن</a>
+          <a href="#services" onclick="smoothScroll('services')" id="fNav3">خدماتنا</a>
+          <a href="#doctors" onclick="smoothScroll('doctors')" id="fNav4">الأطباء</a>
+          <a href="#gallery" onclick="smoothScroll('gallery')" id="fNav5">معرض الصور</a>
+          <a href="#blog" onclick="smoothScroll('blog')" id="fNav6">المقالات</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title" id="fSrv">خدماتنا</div>
+        <div class="footer-links">
+          <a href="#services" id="fS1">تبييض الأسنان</a>
+          <a href="#services" id="fS2">تقويم الأسنان</a>
+          <a href="#services" id="fS3">زراعة الأسنان</a>
+          <a href="#services" id="fS4">طب أسنان الأطفال</a>
+          <a href="#services" id="fS5">علاج العصب</a>
+          <a href="#services" id="fS6">تنظيف الأسنان</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title" id="fContact">تواصل معنا</div>
+        <div class="footer-contact-items">
+          <div class="fc-item"><i class="fa-solid fa-phone"></i><span>+20 114 076 5347</span></div>
+          <div class="fc-item"><i class="fa-solid fa-envelope"></i><span>info@deltadentalcenter.com</span></div>
+          <div class="fc-item"><i class="fa-solid fa-location-dot"></i><span id="fAddr">طنطا، محافظة الغربية</span></div>
+          <div class="fc-item"><i class="fa-solid fa-clock"></i><span id="fHours">السبت – الخميس: 9ص – 9م</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy" id="fCopy">© 2025 <span>مركز الدلتا لطب الأسنان</span>. جميع الحقوق محفوظة.</div>
+      <div class="footer-copy">Made with <span>♥</span></div>
+    </div>
+  </div>
+</footer>
 
 <script>
 const data={
@@ -530,8 +799,7 @@ const data={
     btn1:'احجز موعدك الآن',btn2:'اعرف أكثر',
     stat1:'مريض سعيد',stat2:'سنوات خبرة',stat3:'طبيب متخصص',
     fc1:'تقييم المرضى',fc2:'عمليات ناجحة',fc2v:'+12,000 عملية',
-    aboutLabel:'عن عيادتنا',
-    aboutTitle:'رعاية أسنان احترافية<br>بلمسة إنسانية دافئة.',
+    aboutLabel:'عن عيادتنا',aboutTitle:'رعاية أسنان احترافية<br>بلمسة إنسانية دافئة.',
     aboutDesc:'في مركز الدلتا، نؤمن بأن ابتسامتك تستحق الأفضل. نجمع بين أحدث تقنيات طب الأسنان وفريق متخصص ذو خبرة واسعة لنقدم لك ولعائلتك تجربة علاجية استثنائية في بيئة مريحة وآمنة.',
     feat1t:'معايير طبية عالمية',feat1d:'معتمدون على أعلى معايير السلامة والجودة الدولية ISO 9001',
     feat2t:'مواعيد مرنة على مدار اليوم',feat2d:'متاحون السبت حتى الخميس من 9 صباحاً حتى 9 مساءً',
@@ -539,27 +807,41 @@ const data={
     feat4t:'أسعار شفافة بلا مفاجآت',feat4d:'خطة علاج واضحة ومفصّلة من أول يوم دون رسوم مخفية',
     badgeLbl:'سنة خبرة',
     srvLabel:'خدماتنا',srvTitle:'رعاية أسنان شاملة لجميع الأعمار',srvSub:'اكتشف مجموعة خدماتنا الطبية المتكاملة المصممة لصحتك وراحتك',
-    sc1t:'تبييض الأسنان',sc1d:'احصل على ابتسامة أكثر إشراقاً وبياضاً في جلسة واحدة بأحدث تقنيات التبييض.',sc1l:'اعرف أكثر',
-    sc2t:'تقويم الأسنان',sc2d:'حلول تقويم حديثة تشمل التقويم الشفاف والتقليدي لابتسامة مثالية ومستقيمة.',sc2l:'اعرف أكثر',
-    sc3t:'زراعة الأسنان',sc3d:'حلول زراعة دائمة وطبيعية المظهر بمعدلات نجاح عالية وضمان مدى الحياة.',sc3l:'اعرف أكثر',
-    sc4t:'طب أسنان الأطفال',sc4d:'رعاية لطيفة وودية لأسنان أطفالك في بيئة مريحة ومحببة تجعل الزيارة ممتعة.',sc4l:'اعرف أكثر',
-    sc5t:'علاج العصب',sc5d:'علاج ترميمي خالٍ من الألم للحفاظ على أسنانك التالفة وتخفيف آلام الضرس.',sc5l:'اعرف أكثر',
-    sc6t:'تنظيف الأسنان',sc6d:'تنظيف وتلميع احترافي لإزالة الجير والبكتيريا والوقاية من أمراض اللثة.',sc6l:'اعرف أكثر',
-    mhTitle:'مركز الدلتا لطب الأسنان',mhSub:'رعاية متكاملة · تقنيات حديثة · فريق متخصص',
-    ms1:'مريض سعيد',ms2:'سنوات خبرة',ms3:'طبيب متخصص',ms4:'تقييم المرضى',
-    t1:'عن المركز',t2:'خدماتنا',t3:'فريقنا',t4:'لماذا نحن',
-    aboutPara:'مركز الدلتا لطب الأسنان هو مؤسسة طبية رائدة تأسست منذ أكثر من 15 عامًا في قلب المدينة. نسعى دومًا إلى تقديم تجربة علاجية استثنائية تجمع بين الدقة الطبية والراحة الكاملة للمريض.',
-    ic1t:'الموقع',ic1v:'طنطا، محافظة الغربية',ic2t:'ساعات العمل',ic2v:'السبت – الخميس: 9ص – 9م',
-    ic3t:'تواصل معنا',ic3v:'010 0000 0000',ic4t:'الاعتماد',ic4v:'معتمد دولياً ISO 9001',
-    dr1n:'د. أحمد السيد',dr1r:'استشاري تجميل الأسنان',dr1e:'15 سنة خبرة',
-    dr2n:'د. منى علي',dr2r:'أخصائية زراعة الأسنان',dr2e:'12 سنة خبرة',
-    dr3n:'د. محمد خالد',dr3r:'أخصائي تقويم الأسنان',dr3e:'10 سنوات خبرة',
-    dr4n:'د. سارة حسن',dr4r:'أخصائية أسنان الأطفال',dr4e:'8 سنوات خبرة',
-    w1t:'تقنيات متطورة',w1d:'نستخدم أحدث الأجهزة والمعدات الطبية المعتمدة دولياً.',
-    w2t:'راحة المريض أولاً',w2d:'بيئة مريحة وهادئة مصممة لتقليل القلق والتوتر.',
-    w3t:'أسعار شفافة',w3d:'لا رسوم مخفية — خطة علاج واضحة من أول يوم.',
-    w4t:'مواعيد مرنة',w4d:'حجز سهل وسريع عبر الهاتف أو الإنترنت على مدار اليوم.',
-    mfBtn:'احجز موعدك الآن',mfClose:'إغلاق'
+    sc1t:'تبييض الأسنان',sc1d:'احصل على ابتسامة أكثر إشراقاً وبياضاً في جلسة واحدة بأحدث تقنيات التبييض.',
+    sc2t:'تقويم الأسنان',sc2d:'حلول تقويم حديثة تشمل التقويم الشفاف والتقليدي لابتسامة مثالية.',
+    sc3t:'زراعة الأسنان',sc3d:'حلول زراعة دائمة وطبيعية المظهر بمعدلات نجاح عالية وضمان مدى الحياة.',
+    sc4t:'طب أسنان الأطفال',sc4d:'رعاية لطيفة وودية لأسنان أطفالك في بيئة مريحة ومحببة.',
+    sc5t:'علاج العصب',sc5d:'علاج ترميمي خالٍ من الألم للحفاظ على أسنانك التالفة وتخفيف الآلام.',
+    sc6t:'تنظيف الأسنان',sc6d:'تنظيف وتلميع احترافي لإزالة الجير والبكتيريا والوقاية من أمراض اللثة.',
+    docLabel:'أطباؤنا',docTitle:'أطباء يمكنك الوثوق بهم',docSub:'فريق من أمهر الأطباء المتخصصين لرعاية ابتسامتك',
+    chiefBadge:'مدير المركز',chiefName:'د. سيد',chiefRole:'مدير مركز الدلتا لطب الأسنان',
+    chiefDesc:'طبيب أسنان استشاري بخبرة تمتد لأكثر من 30 عامًا، متخصص في تركيبات الأسنان بجميع أنواعها والحالات المتطورة في علاج قنوات العصب. يقود فريقًا متكاملًا من المتخصصين لتقديم أعلى مستويات الرعاية الطبية.',
+    cslbl1:'سنة خبرة',cslbl2:'مريض',cslbl3:'معتمد',chiefBtn:'تواصل الآن',
+    d1n:'د. عبير',d1r:'طبيبة أسنان عام',d1e:'طب أسنان عام',d1b:'تواصل الآن',
+    d2n:'د. مريم',d2r:'أخصائية طب أسنان الأطفال',d2e:'طب أسنان الأطفال',d2b:'تواصل الآن',
+    d3n:'د. شيماء',d3r:'أخصائية الحشو وعلاج العصب',d3e:'حشو عادي وحشو عصب',d3b:'تواصل الآن',
+    d4n:'د. عبدالرحمن الطويل',d4r:'أخصائي زراعة الأسنان وجراحة الوجه والفكين',d4e:'زراعة وجراحة الفكين',d4b:'تواصل الآن',
+    d5n:'د. عبدالله خليل',d5r:'أخصائي تقويم الأسنان وتقويم بروز الفكين',d5e:'تقويم أسنان وفكين',d5b:'تواصل الآن',
+    galLabel:'أعمالنا',galTitle:'ابتسامات حقيقية، نتائج حقيقية',galSub:'شاهد التحول المذهل قبل وبعد علاج أسنانك في مركزنا',
+    gBefore1:'قبل',gAfter1:'بعد',gBefore2:'قبل',gAfter2:'بعد',
+    blogLabel:'مدونتنا',blogTitle:'أحدث النصائح والأخبار الطبية',blogSub:'نشارك معك أهم المعلومات لصحة أسنان مثالية',
+    bt1:'نصائح يومية',bn1:'5 عادات يومية لأسنان أكثر صحة وإشراقاً',bd1:'اكتشف عادات بسيطة يمكنك ممارستها يومياً في المنزل لحماية أسنانك من التلف والحفاظ على ابتسامة مشرقة.',bl1:'اقرأ المزيد',
+    bt2:'تقويم الأسنان',bn2:'الفينير الشفاف مقابل التقويم التقليدي: أيهما أفضل؟',bd2:'مقارنة شاملة بين الخيارين لمساعدتك في اتخاذ القرار الأمثل لأسنانك وميزانيتك.',bl2:'اقرأ المزيد',
+    bt3:'أسنان الأطفال',bn3:'دليل الآباء لحماية أسنان أطفالهم من التسوس',bd3:'نصائح طبية وأساليب مثبتة لمساعدة أطفالك على حب تنظيف أسنانهم.',bl3:'اقرأ المزيد',
+    bookLabel:'احجز موعد',bookTitle:'هل تحتاج مساعدة فورية؟',
+    biTitle:'تواصل معنا مباشرة',biDesc:'فريقنا الطبي على استعداد للإجابة على جميع استفساراتك وحجز موعدك في أقرب وقت ممكن.',
+    bil1:'اتصل بنا',bil2:'راسلنا',bil3:'ساعات العمل',bil4:'العنوان',
+    biHours:'السبت – الخميس: 9 ص – 9 م',biAddr:'طنطا، محافظة الغربية',
+    fl1:'الاسم الكامل',fl2:'رقم الهاتف',fl3:'اختر الخدمة',fl4:'ملاحظات إضافية (اختياري)',
+    fso:'اختر خدمة...',fs1:'تبييض الأسنان',fs2:'تقويم الأسنان',fs3:'زراعة الأسنان',fs4:'طب أسنان الأطفال',fs5:'علاج العصب',fs6:'تنظيف الأسنان',fs7:'حشو الأسنان',fs8:'تجميل الابتسامة',fs9:'علاج اللثة',fs10:'خلع الأسنان',fs11:'طقم الأسنان',fs12:'كشف',fs13:'تقويم بروز الفكين',fs14:'تركيبات الأسنان',
+    fSubmit:'إرسال الطلب الآن',
+    fLogoMain:'مركز الدلتا',fLogoSub:'لطب الأسنان',
+    fDesc:'رعاية أسنان متكاملة واحترافية مصممة لصحة وراحة عائلتك في بيئة طبية آمنة وحديثة.',
+    fLink:'روابط سريعة',fSrv:'خدماتنا',fContact:'تواصل معنا',
+    fNav1:'الرئيسية',fNav2:'من نحن',fNav3:'خدماتنا',fNav4:'الأطباء',fNav5:'معرض الصور',fNav6:'المقالات',
+    fS1:'تبييض الأسنان',fS2:'تقويم الأسنان',fS3:'زراعة الأسنان',fS4:'طب أسنان الأطفال',fS5:'علاج العصب',fS6:'تنظيف الأسنان',
+    fAddr:'طنطا، محافظة الغربية',fHours:'السبت – الخميس: 9ص – 9م',
+    fCopy:'© 2025 مركز الدلتا لطب الأسنان. جميع الحقوق محفوظة.'
   },
   en:{
     dir:'ltr',lang:'en',
@@ -572,8 +854,7 @@ const data={
     btn1:'Book Appointment',btn2:'Learn More',
     stat1:'Happy Patients',stat2:'Years Experience',stat3:'Specialist Doctors',
     fc1:'Patient Rating',fc2:'Successful Ops',fc2v:'+12,000 Ops',
-    aboutLabel:'ABOUT OUR CLINIC',
-    aboutTitle:'Professional Dental Care<br>with a Gentle Touch.',
+    aboutLabel:'ABOUT OUR CLINIC',aboutTitle:'Professional Dental Care<br>with a Gentle Touch.',
     aboutDesc:'At Delta Center, we believe your smile deserves the best. We combine cutting-edge dental technology with a highly experienced team to deliver exceptional care in a safe, comfortable environment.',
     feat1t:'World-Class Medical Standards',feat1d:'Certified to the highest international safety and quality standards ISO 9001',
     feat2t:'Flexible Hours All Day',feat2d:'Available Saturday through Thursday from 9 AM to 9 PM',
@@ -581,27 +862,41 @@ const data={
     feat4t:'Transparent Pricing, No Surprises',feat4d:'A clear, detailed treatment plan from day one with no hidden fees',
     badgeLbl:'Years Experience',
     srvLabel:'OUR SERVICES',srvTitle:'Comprehensive Dental Care for All Ages',srvSub:'Explore our range of professional dental services designed for your health and comfort',
-    sc1t:'Teeth Whitening',sc1d:'Get a brighter, whiter smile in just one session with our advanced whitening technology.',sc1l:'Learn More',
-    sc2t:'Orthodontics',sc2d:'Modern alignment solutions including clear aligners and traditional braces for a perfect smile.',sc2l:'Learn More',
-    sc3t:'Dental Implants',sc3d:'Permanent and natural-looking tooth replacements with high success rates and lifetime warranty.',sc3l:'Learn More',
-    sc4t:'Pediatric Dentistry',sc4d:"Gentle and friendly dental care to keep your child's little teeth healthy and cavity-free.",sc4l:'Learn More',
-    sc5t:'Root Canal & Fillings',sc5d:'Pain-free restorative treatments to save damaged teeth and relieve toothache effectively.',sc5l:'Learn More',
-    sc6t:'Teeth Cleaning',sc6d:'Professional scaling and polishing to remove plaque and prevent gum disease.',sc6l:'Learn More',
-    mhTitle:'Delta Center for Dental Care',mhSub:'Full Care · Modern Tech · Expert Team',
-    ms1:'Happy Patients',ms2:'Years Experience',ms3:'Specialist Doctors',ms4:'Patient Rating',
-    t1:'About Us',t2:'Services',t3:'Our Team',t4:'Why Us',
-    aboutPara:'Delta Dental Center is a leading medical institution established over 15 years ago in the heart of the city. We always strive to deliver an exceptional treatment experience combining medical precision with complete patient comfort.',
-    ic1t:'Location',ic1v:'Tanta, Gharbia Governorate',ic2t:'Working Hours',ic2v:'Sat – Thu: 9 AM – 9 PM',
-    ic3t:'Contact Us',ic3v:'010 0000 0000',ic4t:'Accreditation',ic4v:'Internationally Certified ISO 9001',
-    dr1n:'Dr. Ahmed El-Sayed',dr1r:'Cosmetic Dentistry Consultant',dr1e:'15 Years Experience',
-    dr2n:'Dr. Mona Ali',dr2r:'Dental Implants Specialist',dr2e:'12 Years Experience',
-    dr3n:'Dr. Mohamed Khaled',dr3r:'Orthodontics Specialist',dr3e:'10 Years Experience',
-    dr4n:'Dr. Sara Hassan',dr4r:"Children's Dentistry Specialist",dr4e:'8 Years Experience',
-    w1t:'Advanced Technology',w1d:'We use the latest internationally certified medical equipment.',
-    w2t:'Patient Comfort First',w2d:'A calm environment designed to reduce anxiety and stress.',
-    w3t:'Transparent Pricing',w3d:'No hidden fees — a clear treatment plan from day one.',
-    w4t:'Flexible Appointments',w4d:'Easy & fast booking via phone or online anytime.',
-    mfBtn:'Book Your Appointment Now',mfClose:'Close'
+    sc1t:'Teeth Whitening',sc1d:'Get a brighter, whiter smile in just one session with our advanced whitening technology.',
+    sc2t:'Orthodontics',sc2d:'Modern alignment solutions including clear aligners and traditional braces for a perfect smile.',
+    sc3t:'Dental Implants',sc3d:'Permanent and natural-looking tooth replacements with high success rates.',
+    sc4t:'Pediatric Dentistry',sc4d:"Gentle and friendly dental care to keep your child's little teeth healthy.",
+    sc5t:'Root Canal',sc5d:'Pain-free restorative treatments to save damaged teeth and relieve toothache.',
+    sc6t:'Teeth Cleaning',sc6d:'Professional scaling and polishing to remove plaque and prevent gum disease.',
+    docLabel:'OUR DOCTORS',docTitle:'Doctors You Can Trust',docSub:'A team of the most skilled specialist doctors to care for your smile',
+    chiefBadge:'Center Director',chiefName:'Dr. Sayed',chiefRole:'Director of Delta Dental Center',
+    chiefDesc:'A consultant dental surgeon with over 30 years of experience, specializing in all types of dental prosthetics and advanced root canal cases. He leads a full specialist team to deliver the highest levels of medical care.',
+    cslbl1:'Years Exp.',cslbl2:'Patients',cslbl3:'Certified',chiefBtn:'Contact Now',
+    d1n:'Dr. Abeer',d1r:'General Dentist',d1e:'General Dentistry',d1b:'Contact Now',
+    d2n:'Dr. Mariam',d2r:"Children's Dentistry Specialist",d2e:'Pediatric Dentistry',d2b:'Contact Now',
+    d3n:'Dr. Shimaa',d3r:'Filling & Root Canal Specialist',d3e:'Filling & Root Canal',d3b:'Contact Now',
+    d4n:'Dr. Abdelrahman El taweel',d4r:'Dental Implants & Maxillofacial Surgery',d4e:'Implants & Jaw Surgery',d4b:'Contact Now',
+    d5n:'Dr. Abdullah Khalil',d5r:'Orthodontics & Jaw Protrusion Specialist',d5e:'Orthodontics & Jaw Alignment',d5b:'Contact Now',
+    galLabel:'OUR WORK',galTitle:'Real Smiles, Real Results',galSub:'See the amazing transformation before and after treatment at our center',
+    gBefore1:'Before',gAfter1:'After',gBefore2:'Before',gAfter2:'After',
+    blogLabel:'OUR BLOG',blogTitle:'Latest Dental Tips & News',blogSub:'We share the most important information for perfect dental health',
+    bt1:'Daily Tips',bn1:'5 Daily Habits for Brighter and Healthier Teeth',bd1:'Discover simple, everyday habits you can easily practice at home to protect your teeth from stains, prevent cavities, and maintain a fresh smile.',bl1:'Read More',
+    bt2:'Orthodontics',bn2:'Clear Aligners vs. Traditional Braces: Which is Best?',bd2:'A comprehensive comparison between modern clear aligners and traditional metal braces to help you choose the perfect fit for your lifestyle and budget.',bl2:'Read More',
+    bt3:"Children's Teeth",bn3:"Parents' Guide to Preventing Cavities in Children",bd3:'Expert dental tips and proven strategies to help your children love brushing their teeth and protect their little smiles from early decay.',bl3:'Read More',
+    bookLabel:'BOOK APPOINTMENT',bookTitle:'Need Immediate Assistance?',
+    biTitle:'Contact Us Directly',biDesc:'Our medical team is ready to answer all your questions and book your appointment as soon as possible.',
+    bil1:'Call Us',bil2:'Email Us',bil3:'Working Hours',bil4:'Address',
+    biHours:'Sat – Thu: 9:00 AM – 9:00 PM',biAddr:'Tanta, Gharbia Governorate',
+    fl1:'Full Name',fl2:'Phone Number',fl3:'Select Service',fl4:'Additional Notes (Optional)',
+    fso:'Choose a service...',fs1:'Teeth Whitening',fs2:'Orthodontics',fs3:'Dental Implants',fs4:'Pediatric Dentistry',fs5:'Root Canal',fs6:'Teeth Cleaning',fs7:'Dental Filling',fs8:'Smile Makeover',fs9:'Gum Treatment',fs10:'Tooth Extraction',fs11:'Dentures',fs12:'Checkup / Consultation',fs13:'Jaw Alignment',fs14:'Dental Prosthetics',
+    fSubmit:'Send Request Now',
+    fLogoMain:'Delta Center',fLogoSub:'Dental Clinic',
+    fDesc:'Comprehensive and professional dental care designed for your family\'s health and comfort.',
+    fLink:'Quick Links',fSrv:'Our Services',fContact:'Contact Us',
+    fNav1:'Home',fNav2:'About Us',fNav3:'Services',fNav4:'Doctors',fNav5:'Gallery',fNav6:'Blog',
+    fS1:'Teeth Whitening',fS2:'Orthodontics',fS3:'Dental Implants',fS4:'Pediatric Dentistry',fS5:'Root Canal',fS6:'Teeth Cleaning',
+    fAddr:'Tanta, Gharbia Governorate',fHours:'Sat – Thu: 9 AM – 9 PM',
+    fCopy:'© 2025 Delta Dental Center. All rights reserved.'
   }
 };
 
@@ -611,71 +906,149 @@ function setLang(lang){
   document.documentElement.dir=d.dir;
   document.body.className=lang==='en'?'en':'';
   document.getElementById('langCheck').checked=lang==='en';
-
-  const map={
-    logoMain:'logoMain',logoSub:'logoSub',cta:'ctaText',mobileCta:'mobileCta',
-    badge:'badgeText',heroDesc:'heroDesc',btn1:'btn1Text',btn2:'btn2Text',
-    stat1:'stat1',stat2:'stat2',stat3:'stat3',
-    fc1:'fc1Label',fc2:'fc2Label',fc2v:'fc2Val',
-    aboutLabel:'aboutLabel',aboutDesc:'aboutDesc',badgeLbl:'badgeLbl',
-    feat1t:'feat1t',feat1d:'feat1d',feat2t:'feat2t',feat2d:'feat2d',
-    feat3t:'feat3t',feat3d:'feat3d',feat4t:'feat4t',feat4d:'feat4d',
-    srvLabel:'srvLabel',srvTitle:'srvTitle',srvSub:'srvSub',
-    sc1t:'sc1t',sc1d:'sc1d',sc1l:'sc1l',sc2t:'sc2t',sc2d:'sc2d',sc2l:'sc2l',
-    sc3t:'sc3t',sc3d:'sc3d',sc3l:'sc3l',sc4t:'sc4t',sc4d:'sc4d',sc4l:'sc4l',
-    sc5t:'sc5t',sc5d:'sc5d',sc5l:'sc5l',sc6t:'sc6t',sc6d:'sc6d',sc6l:'sc6l',
-    mhTitle:'mhTitle',mhSub:'mhSub',
-    ms1:'ms1',ms2:'ms2',ms3:'ms3',ms4:'ms4',
-    t1:'t1',t2:'t2',t3:'t3',t4:'t4',
-    aboutPara:'aboutPara',
-    ic1t:'ic1t',ic1v:'ic1v',ic2t:'ic2t',ic2v:'ic2v',
-    ic3t:'ic3t',ic3v:'ic3v',ic4t:'ic4t',ic4v:'ic4v',
-    dr1n:'dr1n',dr1r:'dr1r',dr1e:'dr1e',dr2n:'dr2n',dr2r:'dr2r',dr2e:'dr2e',
-    dr3n:'dr3n',dr3r:'dr3r',dr3e:'dr3e',dr4n:'dr4n',dr4r:'dr4r',dr4e:'dr4e',
-    w1t:'w1t',w1d:'w1d',w2t:'w2t',w2d:'w2d',w3t:'w3t',w3d:'w3d',w4t:'w4t',w4d:'w4d',
-    mfBtn:'mfBtn',mfClose:'mfClose'
-  };
-  Object.entries(map).forEach(([key,id])=>{
-    const el=document.getElementById(id);
-    if(el&&d[key]!==undefined) el.textContent=d[key];
+  const keys=Object.keys(d);
+  keys.forEach(k=>{
+    if(k==='dir'||k==='lang'||k==='links'||k==='heroTitle'||k==='aboutTitle') return;
+    const el=document.getElementById(k);
+    if(el) el.textContent=d[k];
   });
   document.getElementById('heroTitle').innerHTML=d.heroTitle;
   document.getElementById('aboutTitle').innerHTML=d.aboutTitle;
-  document.querySelectorAll('.nav-links .link-label').forEach((el,i)=>{ if(d.links[i]) el.textContent=d.links[i]; });
-  document.querySelectorAll('.mobile-menu .link-label').forEach((el,i)=>{ if(d.links[i]) el.textContent=d.links[i]; });
+  document.querySelectorAll('.nav-links .link-label').forEach((el,i)=>{if(d.links[i]) el.textContent=d.links[i];});
+  document.querySelectorAll('.mobile-menu .link-label').forEach((el,i)=>{if(d.links[i]) el.textContent=d.links[i];});
 }
 
 function setActive(el){
   document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
   el.classList.add('active');
-  const rip=document.createElement('div');
-  rip.className='ripple';
+  const rip=document.createElement('div');rip.className='ripple';
   const r=el.getBoundingClientRect();
   rip.style.left=(r.width/2)+'px';rip.style.top=(r.height/2)+'px';
   el.appendChild(rip);setTimeout(()=>rip.remove(),600);
 }
-function mobileActive(el){
-  document.querySelectorAll('.mobile-menu a').forEach(a=>a.classList.remove('active'));
-  el.classList.add('active');
+function mobileActive(el){document.querySelectorAll('.mobile-menu a').forEach(a=>a.classList.remove('active'));el.classList.add('active');}
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open');document.getElementById('burger').classList.toggle('open');}
+function smoothScroll(id){setTimeout(()=>{const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});},50);}
+
+function sendWhatsApp(){
+  const name=document.getElementById('fName').value.trim();
+  const phone=document.getElementById('fPhone').value.trim();
+  const service=document.getElementById('fService').value.trim();
+  const notes=document.getElementById('fNotes').value.trim();
+  const isEn=document.body.classList.contains('en');
+  if(!name||!phone||!service){
+    alert(isEn?'Please fill in all required fields.':'من فضلك أكمل جميع الحقول المطلوبة.');
+    return;
+  }
+  const msg=isEn
+    ?`🦷 *New Appointment Request - Delta Dental Center*\n\n👤 *Name:* ${name}\n📞 *Phone:* ${phone}\n🏥 *Service:* ${service}${notes?'\n📝 *Notes:* '+notes:''}\n\n_Sent from the website_`
+    :`🦷 *طلب حجز جديد - مركز الدلتا لطب الأسنان*\n\n👤 *الاسم:* ${name}\n📞 *الهاتف:* ${phone}\n🏥 *الخدمة:* ${service}${notes?'\n📝 *ملاحظات:* '+notes:''}\n\n_أُرسل من الموقع الإلكتروني_`;
+  window.open('https://wa.me/201140765347?text='+encodeURIComponent(msg),'_blank');
 }
-function toggleMenu(){
-  document.getElementById('mobileMenu').classList.toggle('open');
-  document.getElementById('burger').classList.toggle('open');
+
+const blogData={
+  ar:[
+    {
+      img:'national-cancer-institute-7K6vUxfxM24-unsplash.jpg',
+      tag:'نصائح يومية',
+      title:'5 عادات يومية لأسنان أكثر صحة وإشراقاً',
+      tips:[
+        {title:'فرشاة أسنانك مرتين يومياً',desc:'استخدم فرشاة ناعمة ومعجون يحتوي على الفلورايد، وافرش لمدة دقيقتين في الصباح وقبل النوم.'},
+        {title:'استخدم خيط الأسنان يومياً',desc:'يزيل خيط الأسنان البلاك والبكتيريا من بين الأسنان حيث لا تصل الفرشاة، مما يمنع التسوس وأمراض اللثة.'},
+        {title:'اشرب الماء بكثرة',desc:'الماء يغسل بقايا الطعام والبكتيريا، ويحافظ على رطوبة الفم، وهو أفضل مشروب لصحة أسنانك.'},
+        {title:'قلل السكريات والمشروبات الغازية',desc:'السكر يغذي البكتيريا التي تسبب التسوس. حاول استبدال العصائر والمشروبات الغازية بالماء أو الحليب.'},
+        {title:'زر طبيب أسنانك كل 6 أشهر',desc:'الكشف الدوري يكتشف المشاكل مبكراً قبل أن تتفاقم، ويشمل تنظيف احترافياً يزيل الجير الذي لا تستطيع إزالته في المنزل.'}
+      ]
+    },
+    {
+      img:'geniova-technologies-irPpXQF5bSI-unsplash.jpg',
+      tag:'تقويم الأسنان',
+      title:'الفينير الشفاف مقابل التقويم التقليدي: أيهما أفضل؟',
+      tips:[
+        {title:'التقويم الشفاف (Invisalign)',desc:'شفاف وغير مرئي، يمكن إزالته عند الأكل والتنظيف، ومريح أكثر ويحتاج زيارات أقل للطبيب.'},
+        {title:'التقويم التقليدي (المعدني)',desc:'أكثر فعالية في علاج الحالات المعقدة، أرخص تكلفة، ولا يعتمد على التزام المريض بارتدائه.'},
+        {title:'المدة الزمنية',desc:'التقويم الشفاف عادةً 6-18 شهراً للحالات البسيطة، بينما التقليدي يمتد من 18 شهراً إلى 3 سنوات حسب الحالة.'},
+        {title:'التكلفة',desc:'التقويم الشفاف أغلى عموماً من التقليدي، لكن الفرق يتفاوت حسب المركز الطبي والحالة المطلوب علاجها.'},
+        {title:'الاختيار المناسب لك',desc:'استشر طبيبك المتخصص لتحديد الأنسب لحالتك. في مركز الدلتا يقدم د. عبدالله خليل استشارة شاملة ومجانية.'}
+      ]
+    },
+    {
+      img:'vantage-point-photographers-Rx3hQk-d6F8-unsplash.jpg',
+      tag:'أسنان الأطفال',
+      title:'دليل الآباء لحماية أسنان أطفالهم من التسوس',
+      tips:[
+        {title:'ابدأ مبكراً بتنظيف الفم',desc:'نظّف لثة طفلك بقطعة قماش مبللة قبل ظهور الأسنان، وابدأ باستخدام فرشاة الأسنان فور ظهور أول سنة.'},
+        {title:'تجنب إرسال الطفل للنوم بالرضاعة',desc:'العصائر والحليب يتركان سكراً على الأسنان أثناء النوم مما يسبب ما يُعرف بـ "تسوس الرضاعة".'},
+        {title:'علّم طفلك الفرشاة الصحيحة',desc:'اجعل التنظيف ممتعاً باستخدام فرشاة مزخرفة أو أغنية تشجيعية. الأطفال يتعلمون بالتقليد، فافرش أسنانك أمامهم.'},
+        {title:'قلل الحلوى والمشروبات السكرية',desc:'استبدل الحلوى بفواكه طازجة واجعل الماء المشروب الأساسي. الجزر والتفاح يساعدان على تنظيف الأسنان طبيعياً.'},
+        {title:'زيارة الطبيب قبل السنة الأولى',desc:'ابدأ بزيارة طبيب أسنان الأطفال عند ظهور أول سن أو قبل عيد الميلاد الأول على أبعد تقدير.'}
+      ]
+    }
+  ],
+  en:[
+    {
+      img:'national-cancer-institute-7K6vUxfxM24-unsplash.jpg',
+      tag:'Daily Tips',
+      title:'5 Daily Habits for Brighter and Healthier Teeth',
+      tips:[
+        {title:'Brush Twice a Day',desc:'Use a soft-bristled toothbrush with fluoride toothpaste. Brush for at least two minutes in the morning and before bed.'},
+        {title:'Floss Daily',desc:'Flossing removes plaque and bacteria from between teeth where your brush can\'t reach, preventing cavities and gum disease.'},
+        {title:'Drink Plenty of Water',desc:'Water washes away food particles and bacteria, keeps your mouth hydrated, and is the best drink for your dental health.'},
+        {title:'Reduce Sugar & Soda',desc:'Sugar feeds the bacteria that cause tooth decay. Try replacing juices and sodas with water or milk whenever possible.'},
+        {title:'Visit Your Dentist Every 6 Months',desc:'Regular checkups catch problems early and include professional cleaning to remove tartar that home brushing can\'t eliminate.'}
+      ]
+    },
+    {
+      img:'geniova-technologies-irPpXQF5bSI-unsplash.jpg',
+      tag:'Orthodontics',
+      title:'Clear Aligners vs. Traditional Braces: Which is Best?',
+      tips:[
+        {title:'Clear Aligners (Invisalign)',desc:'Nearly invisible, removable for eating and cleaning, more comfortable, and require fewer clinic visits.'},
+        {title:'Traditional Metal Braces',desc:'More effective for complex cases, lower cost, and don\'t rely on patient compliance since they\'re fixed.'},
+        {title:'Treatment Duration',desc:'Clear aligners typically take 6–18 months for mild cases, while traditional braces may last 18 months to 3 years depending on severity.'},
+        {title:'Cost Comparison',desc:'Clear aligners are generally more expensive than traditional braces, but the difference varies by clinic and case complexity.'},
+        {title:'Which is Right for You?',desc:'Consult your specialist. At Delta Center, Dr. Abdullah Khalil offers a comprehensive free consultation to find the best option for your case.'}
+      ]
+    },
+    {
+      img:'vantage-point-photographers-Rx3hQk-d6F8-unsplash.jpg',
+      tag:"Children's Teeth",
+      title:"Parents' Guide to Preventing Cavities in Children",
+      tips:[
+        {title:'Start Oral Care Early',desc:'Wipe your baby\'s gums with a damp cloth before teeth appear, and start using a toothbrush as soon as the first tooth erupts.'},
+        {title:'Avoid Bottle Feeding Before Sleep',desc:'Juices and milk leave sugar on teeth during sleep, causing what\'s known as "baby bottle tooth decay".'},
+        {title:'Teach Proper Brushing',desc:'Make brushing fun with a colorful toothbrush or a song. Children learn by imitation — brush your teeth in front of them!'},
+        {title:'Limit Sweets & Sugary Drinks',desc:'Replace candy with fresh fruits and make water the primary drink. Carrots and apples actually help clean teeth naturally.'},
+        {title:'First Dental Visit Before Age 1',desc:'Schedule the first pediatric dental visit when the first tooth appears or before the first birthday at the latest.'}
+      ]
+    }
+  ]
+};
+
+let currentLangForBlog='ar';
+
+function openBlog(e,idx){
+  e.preventDefault();
+  const lang=document.body.classList.contains('en')?'en':'ar';
+  const post=blogData[lang][idx];
+  document.getElementById('bmImg').src=post.img;
+  document.getElementById('bmTag').textContent=post.tag;
+  document.getElementById('bmTitle').textContent=post.title;
+  const cont=document.getElementById('bmContent');
+  cont.innerHTML='';
+  post.tips.forEach((t,i)=>{
+    const div=document.createElement('div');
+    div.className='bm-tip';
+    div.innerHTML=`<div class="bm-tip-num">${i+1}</div><div><div class="bm-tip-title">${t.title}</div><div class="bm-tip-desc">${t.desc}</div></div>`;
+    cont.appendChild(div);
+  });
+  document.getElementById('blogOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
 }
-function smoothScroll(id){
-  setTimeout(()=>{ const el=document.getElementById(id); if(el) el.scrollIntoView({behavior:'smooth'}); },50);
-}
-function openModal(e){if(e)e.preventDefault();document.getElementById('modalOverlay').classList.add('open');document.body.style.overflow='hidden';}
-function closeModal(){document.getElementById('modalOverlay').classList.remove('open');document.body.style.overflow='';}
-function closeModalOutside(e){if(e.target===document.getElementById('modalOverlay'))closeModal();}
-function switchTab(btn,panelId){
-  document.querySelectorAll('.mtab').forEach(b=>b.classList.remove('active'));
-  document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
-  btn.classList.add('active');
-  document.getElementById(panelId).classList.add('active');
-}
+function closeBlogModal(e){if(e.target===document.getElementById('blogOverlay'))closeBlogModalDirect();}
+function closeBlogModalDirect(){document.getElementById('blogOverlay').classList.remove('open');document.body.style.overflow='';}
+
 window.addEventListener('scroll',()=>{ document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>30); });
-document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeModal(); });
 document.addEventListener('click',e=>{
   const menu=document.getElementById('mobileMenu'),burger=document.getElementById('burger');
   if(menu.classList.contains('open')&&!menu.contains(e.target)&&!burger.contains(e.target)){menu.classList.remove('open');burger.classList.remove('open');}
