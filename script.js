@@ -1,120 +1,79 @@
-const data = {
-  ar: {
-    dir:'rtl', lang:'ar',
-    logoMain:'مركز الدلتا', logoSub:'لطب الأسنان',
-    links:['الرئيسية','من نحن','خدماتنا','الأطباء','معرض الصور','المقالات','تواصل معنا'],
-    cta:'احجز موعد', mobileCta:'احجز موعد الآن',
-    badge:'رعاية أسنانك أولويتنا',
-    heroTitle:'ابتسامتك المثالية<br><span>تبدأ من هنا</span>',
-    heroDesc:'رعاية أسنان عالمية المستوى بلمسة إنسانية دافئة. من التنظيف الدوري حتى تجميل الابتسامة الكاملة — نحن معك في كل خطوة.',
-    btn1:'احجز موعدك الآن', btn2:'اعرف أكثر',
-    stat1:'مريض سعيد', stat2:'سنوات خبرة', stat3:'طبيب متخصص',
-    fc1:'تقييم المرضى', fc2:'عمليات ناجحة', fc2v:'+12,000 عملية',
-    fc3:'معتمد دولياً', fc3v:'ISO 9001', burger:'القائمة'
-  },
-  en: {
-    dir:'ltr', lang:'en',
-    logoMain:'Delta Center', logoSub:'Dental Clinic',
-    links:['Home','About Us','Services','Doctors','Gallery','Blog','Contact'],
-    cta:'Book Appointment', mobileCta:'Book Now',
-    badge:'Your Smile Is Our Priority',
-    heroTitle:'Your Perfect Smile<br><span>Starts Here</span>',
-    heroDesc:'World-class dental care with a gentle touch. From routine cleanings to full smile makeovers — we\'ve got you covered every step of the way.',
-    btn1:'Book Appointment', btn2:'Learn More',
-    stat1:'Happy Patients', stat2:'Years Experience', stat3:'Specialist Doctors',
-    fc1:'Patient Rating', fc2:'Successful Ops', fc2v:'+12,000 Ops',
-    fc3:'Internationally Certified', fc3v:'ISO 9001', burger:'Menu'
-  }
+const data={
+  ar:{dir:'rtl',lang:'ar',logoMain:'مركز الدلتا',logoSub:'لطب الأسنان',links:['الرئيسية','من نحن','خدماتنا','الأطباء','معرض الصور','المقالات','تواصل معنا'],cta:'احجز موعد',mobileCta:'احجز موعد الآن',badge:'رعاية أسنانك أولويتنا',heroTitle:'ابتسامتك المثالية<br><span>تبدأ من هنا</span>',heroDesc:'رعاية أسنان عالمية المستوى بلمسة إنسانية دافئة. من التنظيف الدوري حتى تجميل الابتسامة الكاملة — نحن معك في كل خطوة.',btn1:'احجز موعدك الآن',btn2:'اعرف أكثر',stat1:'مريض سعيد',stat2:'سنوات خبرة',stat3:'طبيب متخصص',fc1:'تقييم المرضى',fc2:'عمليات ناجحة',fc2v:'+12,000 عملية',aboutLabel:'عن عيادتنا',aboutTitle:'رعاية أسنان احترافية<br>بلمسة إنسانية دافئة.',aboutDesc:'في مركز الدلتا، نؤمن بأن ابتسامتك تستحق الأفضل. نجمع بين أحدث تقنيات طب الأسنان وفريق متخصص ذو خبرة واسعة لنقدم لك ولعائلتك تجربة علاجية استثنائية في بيئة مريحة وآمنة.',feat1t:'معايير طبية عالمية',feat1d:'معتمدون على أعلى معايير السلامة والجودة الدولية ISO 9001',feat2t:'مواعيد مرنة على مدار اليوم',feat2d:'متاحون السبت حتى الخميس من 9 صباحاً حتى 9 مساءً',feat3t:'فريق متخصص ومتمرس',feat3d:'أكثر من 6 أطباء متخصصين بخبرات تتراوح بين 8 و15 سنة',feat4t:'أسعار شفافة بلا مفاجآت',feat4d:'خطة علاج واضحة ومفصّلة من أول يوم دون رسوم مخفية',badgeLbl:'سنة خبرة',srvLabel:'خدماتنا',srvTitle:'رعاية أسنان شاملة لجميع الأعمار',srvSub:'اكتشف مجموعة خدماتنا الطبية المتكاملة المصممة لصحتك وراحتك',sc1t:'تبييض الأسنان',sc1d:'احصل على ابتسامة أكثر إشراقاً وبياضاً في جلسة واحدة بأحدث تقنيات التبييض.',sc2t:'تقويم الأسنان',sc2d:'حلول تقويم حديثة تشمل التقويم الشفاف والتقليدي لابتسامة مثالية.',sc3t:'زراعة الأسنان',sc3d:'حلول زراعة دائمة وطبيعية المظهر بمعدلات نجاح عالية وضمان مدى الحياة.',sc4t:'طب أسنان الأطفال',sc4d:'رعاية لطيفة وودية لأسنان أطفالك في بيئة مريحة ومحببة.',sc5t:'علاج العصب',sc5d:'علاج ترميمي خالٍ من الألم للحفاظ على أسنانك التالفة وتخفيف الآلام.',sc6t:'تنظيف الأسنان',sc6d:'تنظيف وتلميع احترافي لإزالة الجير والبكتيريا والوقاية من أمراض اللثة.',docLabel:'أطباؤنا',docTitle:'أطباء يمكنك الوثوق بهم',docSub:'فريق من أمهر الأطباء المتخصصين لرعاية ابتسامتك',chiefBadge:'مدير المركز',chiefName:'د. السيد اليمني',chiefRole:'مدير مركز الدلتا لطب الأسنان',chiefDesc:'طبيب أسنان استشاري بخبرة تمتد لأكثر من 30 عامًا، متخصص في تركيبات الأسنان بجميع أنواعها والحالات المتطورة في علاج قنوات العصب. يقود فريقًا متكاملًا من المتخصصين لتقديم أعلى مستويات الرعاية الطبية.',cslbl1:'سنة خبرة',cslbl2:'مريض',cslbl3:'معتمد',chiefBtn:'تواصل الآن',d1n:'د. عبير',d1r:'طبيبة أسنان عام',d1e:'طب أسنان عام',d1b:'تواصل الآن',d2n:'د. مريم',d2r:'أخصائية طب أسنان الأطفال',d2e:'طب أسنان الأطفال',d2b:'تواصل الآن',d3n:'د. شيماء',d3r:'أخصائية الحشو وعلاج العصب',d3e:'حشو عادي وحشو عصب',d3b:'تواصل الآن',d4n:'د. عبدالرحمن الطويل',d4r:'أخصائي زراعة الأسنان وجراحة الوجه والفكين',d4e:'زراعة وجراحة الفكين',d4b:'تواصل الآن',d5n:'د. عبدالله خليل',d5r:'أخصائي تقويم الأسنان وتقويم بروز الفكين',d5e:'تقويم أسنان وفكين',d5b:'تواصل الآن',galLabel:'أعمالنا',galTitle:'ابتسامات حقيقية، نتائج حقيقية',galSub:'شاهد التحول المذهل قبل وبعد علاج أسنانك في مركزنا',gBefore1:'قبل',gAfter1:'بعد',gBefore2:'قبل',gAfter2:'بعد',blogLabel:'مدونتنا',blogTitle:'أحدث النصائح والأخبار الطبية',blogSub:'نشارك معك أهم المعلومات لصحة أسنان مثالية',bt1:'نصائح يومية',bn1:'5 عادات يومية لأسنان أكثر صحة وإشراقاً',bd1:'اكتشف عادات بسيطة يمكنك ممارستها يومياً في المنزل لحماية أسنانك من التلف والحفاظ على ابتسامة مشرقة.',bl1:'اقرأ المزيد',bt2:'تقويم الأسنان',bn2:'الفينير الشفاف مقابل التقويم التقليدي: أيهما أفضل؟',bd2:'مقارنة شاملة بين الخيارين لمساعدتك في اتخاذ القرار الأمثل لأسنانك وميزانيتك.',bl2:'اقرأ المزيد',bt3:'أسنان الأطفال',bn3:'دليل الآباء لحماية أسنان أطفالهم من التسوس',bd3:'نصائح طبية وأساليب مثبتة لمساعدة أطفالك على حب تنظيف أسنانهم.',bl3:'اقرأ المزيد',bookLabel:'احجز موعد',bookTitle:'هل تحتاج مساعدة فورية؟',biTitle:'تواصل معنا مباشرة',biDesc:'فريقنا الطبي على استعداد للإجابة على جميع استفساراتك وحجز موعدك في أقرب وقت ممكن.',bil1:'اتصل بنا',bil3:'ساعات العمل',bil4:'العنوان',biHours:'السبت – الخميس: 9 ص – 9 م',biAddr:'طنطا، محافظة الغربية',fl1:'الاسم الكامل',fl2:'رقم الهاتف',fl3:'اختر الخدمة',fl4:'ملاحظات إضافية (اختياري)',fso:'اختر خدمة...',fs1:'تبييض الأسنان',fs2:'تقويم الأسنان',fs3:'زراعة الأسنان',fs4:'طب أسنان الأطفال',fs5:'علاج العصب',fs6:'تنظيف الأسنان',fs7:'حشو الأسنان',fs8:'تجميل الابتسامة',fs9:'علاج اللثة',fs10:'خلع الأسنان',fs11:'طقم الأسنان',fs12:'كشف',fs13:'تقويم بروز الفكين',fs14:'تركيبات الأسنان',fSubmit:'إرسال الطلب الآن',fLogoMain:'مركز الدلتا',fLogoSub:'لطب الأسنان',fDesc:'رعاية أسنان متكاملة واحترافية مصممة لصحة وراحة عائلتك في بيئة طبية آمنة وحديثة.',fLink:'روابط سريعة',fSrv:'خدماتنا',fContact:'تواصل معنا',fNav1:'الرئيسية',fNav2:'من نحن',fNav3:'خدماتنا',fNav4:'الأطباء',fNav5:'معرض الصور',fNav6:'المقالات',fS1:'تبييض الأسنان',fS2:'تقويم الأسنان',fS3:'زراعة الأسنان',fS4:'طب أسنان الأطفال',fS5:'علاج العصب',fS6:'تنظيف الأسنان',fAddr:'طنطا، محافظة الغربية',fHours:'السبت – الخميس: 9ص – 9م',fCopy:'© 2025 مركز الدلتا لطب الأسنان. جميع الحقوق محفوظة.'},
+  en:{dir:'ltr',lang:'en',logoMain:'Delta Center',logoSub:'Dental Clinic',links:['Home','About Us','Services','Doctors','Gallery','Blog','Contact'],cta:'Book Appointment',mobileCta:'Book Now',badge:'Your Smile Is Our Priority',heroTitle:'Your Perfect Smile<br><span>Starts Here</span>',heroDesc:"World-class dental care with a gentle touch. From routine cleanings to full smile makeovers — we've got you covered every step of the way.",btn1:'Book Appointment',btn2:'Learn More',stat1:'Happy Patients',stat2:'Years Experience',stat3:'Specialist Doctors',fc1:'Patient Rating',fc2:'Successful Ops',fc2v:'+12,000 Ops',aboutLabel:'ABOUT OUR CLINIC',aboutTitle:'Professional Dental Care<br>with a Gentle Touch.',aboutDesc:'At Delta Center, we believe your smile deserves the best. We combine cutting-edge dental technology with a highly experienced team to deliver exceptional care in a safe, comfortable environment.',feat1t:'World-Class Medical Standards',feat1d:'Certified to the highest international safety and quality standards ISO 9001',feat2t:'Flexible Hours All Day',feat2d:'Available Saturday through Thursday from 9 AM to 9 PM',feat3t:'Expert Specialist Team',feat3d:'Over 6 specialist doctors with 8 to 15 years of experience',feat4t:'Transparent Pricing, No Surprises',feat4d:'A clear, detailed treatment plan from day one with no hidden fees',badgeLbl:'Years Experience',srvLabel:'OUR SERVICES',srvTitle:'Comprehensive Dental Care for All Ages',srvSub:'Explore our range of professional dental services designed for your health and comfort',sc1t:'Teeth Whitening',sc1d:'Get a brighter, whiter smile in just one session with our advanced whitening technology.',sc2t:'Orthodontics',sc2d:'Modern alignment solutions including clear aligners and traditional braces for a perfect smile.',sc3t:'Dental Implants',sc3d:'Permanent and natural-looking tooth replacements with high success rates.',sc4t:'Pediatric Dentistry',sc4d:"Gentle and friendly dental care to keep your child's little teeth healthy.",sc5t:'Root Canal',sc5d:'Pain-free restorative treatments to save damaged teeth and relieve toothache.',sc6t:'Teeth Cleaning',sc6d:'Professional scaling and polishing to remove plaque and prevent gum disease.',docLabel:'OUR DOCTORS',docTitle:'Doctors You Can Trust',docSub:'A team of the most skilled specialist doctors to care for your smile',chiefBadge:'Center Director',chiefName:'Dr. Elsayed Elyamany',chiefRole:'Director of Delta Dental Center',chiefDesc:'A consultant dental surgeon with over 30 years of experience, specializing in all types of dental prosthetics and advanced root canal cases. He leads a full specialist team to deliver the highest levels of medical care.',cslbl1:'Years Exp.',cslbl2:'Patients',cslbl3:'Certified',chiefBtn:'Contact Now',d1n:'Dr. Abeer',d1r:'General Dentist',d1e:'General Dentistry',d1b:'Contact Now',d2n:'Dr. Mariam',d2r:"Children's Dentistry Specialist",d2e:'Pediatric Dentistry',d2b:'Contact Now',d3n:'Dr. Shimaa',d3r:'Filling & Root Canal Specialist',d3e:'Filling & Root Canal',d3b:'Contact Now',d4n:'Dr. Abdelrahman El Taweel',d4r:'Dental Implants & Maxillofacial Surgery',d4e:'Implants & Jaw Surgery',d4b:'Contact Now',d5n:'Dr. Abdullah Khalil',d5r:'Orthodontics & Jaw Protrusion Specialist',d5e:'Orthodontics & Jaw Alignment',d5b:'Contact Now',galLabel:'OUR WORK',galTitle:'Real Smiles, Real Results',galSub:'See the amazing transformation before and after treatment at our center',gBefore1:'Before',gAfter1:'After',gBefore2:'Before',gAfter2:'After',blogLabel:'OUR BLOG',blogTitle:'Latest Dental Tips & News',blogSub:'We share the most important information for perfect dental health',bt1:'Daily Tips',bn1:'5 Daily Habits for Brighter and Healthier Teeth',bd1:'Discover simple, everyday habits you can easily practice at home to protect your teeth from stains, prevent cavities, and maintain a fresh smile.',bl1:'Read More',bt2:'Orthodontics',bn2:'Clear Aligners vs. Traditional Braces: Which is Best?',bd2:'A comprehensive comparison between modern clear aligners and traditional metal braces to help you choose the perfect fit for your lifestyle and budget.',bl2:'Read More',bt3:"Children's Teeth",bn3:"Parents' Guide to Preventing Cavities in Children",bd3:'Expert dental tips and proven strategies to help your children love brushing their teeth and protect their little smiles from early decay.',bl3:'Read More',bookLabel:'BOOK APPOINTMENT',bookTitle:'Need Immediate Assistance?',biTitle:'Contact Us Directly',biDesc:'Our medical team is ready to answer all your questions and book your appointment as soon as possible.',bil1:'Call Us',bil3:'Working Hours',bil4:'Address',biHours:'Sat – Thu: 9:00 AM – 9:00 PM',biAddr:'Tanta, Gharbia Governorate',fl1:'Full Name',fl2:'Phone Number',fl3:'Select Service',fl4:'Additional Notes (Optional)',fso:'Choose a service...',fs1:'Teeth Whitening',fs2:'Orthodontics',fs3:'Dental Implants',fs4:'Pediatric Dentistry',fs5:'Root Canal',fs6:'Teeth Cleaning',fs7:'Dental Filling',fs8:'Smile Makeover',fs9:'Gum Treatment',fs10:'Tooth Extraction',fs11:'Dentures',fs12:'Checkup / Consultation',fs13:'Jaw Alignment',fs14:'Dental Prosthetics',fSubmit:'Send Request Now',fLogoMain:'Delta Center',fLogoSub:'Dental Clinic',fDesc:"Comprehensive and professional dental care designed for your family's health and comfort.",fLink:'Quick Links',fSrv:'Our Services',fContact:'Contact Us',fNav1:'Home',fNav2:'About Us',fNav3:'Services',fNav4:'Doctors',fNav5:'Gallery',fNav6:'Blog',fS1:'Teeth Whitening',fS2:'Orthodontics',fS3:'Dental Implants',fS4:'Pediatric Dentistry',fS5:'Root Canal',fS6:'Teeth Cleaning',fAddr:'Tanta, Gharbia Governorate',fHours:'Sat – Thu: 9 AM – 9 PM',fCopy:'© 2025 Delta Dental Center. All rights reserved.'}
 };
 
-let currentLang = 'ar';
-
-function setLang(lang) {
-  currentLang = lang;
-  const d = data[lang];
-  document.documentElement.lang = lang;
-  document.documentElement.dir = d.dir;
-  document.body.className = lang === 'en' ? 'en' : '';
-  document.getElementById('logoMain').textContent = d.logoMain;
-  document.getElementById('logoSub').textContent = d.logoSub;
-  document.getElementById('ctaText').textContent = d.cta;
-  document.getElementById('mobileCta').textContent = d.mobileCta;
-  document.getElementById('badgeText').textContent = d.badge;
-  document.getElementById('heroTitle').innerHTML = d.heroTitle;
-  document.getElementById('heroDesc').textContent = d.heroDesc;
-  document.getElementById('btn1Text').textContent = d.btn1;
-  document.getElementById('btn2Text').textContent = d.btn2;
-  document.getElementById('stat1').textContent = d.stat1;
-  document.getElementById('stat2').textContent = d.stat2;
-  document.getElementById('stat3').textContent = d.stat3;
-  document.getElementById('fc1Label').textContent = d.fc1;
-  document.getElementById('fc2Label').textContent = d.fc2;
-  document.getElementById('fc2Val').textContent = d.fc2v;
-  document.getElementById('fc3Label').textContent = d.fc3;
-  document.getElementById('fc3Val').textContent = d.fc3v;
-  document.getElementById('burger').setAttribute('aria-label', d.burger);
-  const labels = document.querySelectorAll('.link-label');
-  labels.forEach((el,i) => { if(d.links[i]) el.textContent = d.links[i]; });
-  document.getElementById('btnAr').classList.toggle('active', lang==='ar');
-  document.getElementById('btnEn').classList.toggle('active', lang==='en');
-
-  const about = {
-    ar: {
-      label:'عن عيادتنا',
-      title:'رعاية أسنان احترافية<br>بلمسة إنسانية دافئة.',
-      desc:'في مركزنا، نجمع بين أحدث تقنيات طب الأسنان ونهج رحيم ومتفهم لنوفر لك ولعائلتك أعلى مستويات الرعاية في بيئة مريحة وهادئة.',
-      btn:'اعرف أكثر عنا', arrowClass:'fa-arrow-left', badgeLbl:'سنة خبرة'
-    },
-    en: {
-      label:'ABOUT OUR CLINIC',
-      title:'Professional Dental Care<br>with a Gentle Touch.',
-      desc:'At our clinic, we combine advanced dental technology with a compassionate approach to provide you and your family with the highest quality care in a relaxing environment.',
-      btn:'Learn More About Us', arrowClass:'fa-arrow-right', badgeLbl:'Years Experience'
-    }
-  };
-  const a = about[lang];
-  document.getElementById('aboutLabel').textContent = a.label;
-  document.getElementById('aboutTitle').innerHTML = a.title;
-  document.getElementById('aboutDesc').textContent = a.desc;
-  document.getElementById('aboutBtn').textContent = a.btn;
-  document.getElementById('badgeLbl').textContent = a.badgeLbl;
-  const arr = document.getElementById('aboutArrow');
-  arr.className = 'fa-solid ' + a.arrowClass;
+function setLang(lang){
+  const d=data[lang];
+  document.documentElement.lang=lang;document.documentElement.dir=d.dir;
+  document.body.className=lang==='en'?'en':'';
+  document.getElementById('langCheck').checked=lang==='en';
+  Object.keys(d).forEach(k=>{
+    if(k==='dir'||k==='lang'||k==='links'||k==='heroTitle'||k==='aboutTitle') return;
+    const el=document.getElementById(k);if(el) el.textContent=d[k];
+  });
+  document.getElementById('heroTitle').innerHTML=d.heroTitle;
+  document.getElementById('aboutTitle').innerHTML=d.aboutTitle;
+  document.querySelectorAll('.nav-links .link-label').forEach((el,i)=>{if(d.links[i]) el.textContent=d.links[i];});
+  document.querySelectorAll('.mobile-menu .link-label').forEach((el,i)=>{if(d.links[i]) el.textContent=d.links[i];});
 }
 
-function setActive(el) {
-  document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+function setActive(el){
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
   el.classList.add('active');
-  const r = el.getBoundingClientRect();
-  const rip = document.createElement('div');
-  rip.className = 'ripple';
-  rip.style.left = (r.width/2)+'px';
-  rip.style.top = (r.height/2)+'px';
-  el.appendChild(rip);
-  setTimeout(()=>rip.remove(),600);
+  const rip=document.createElement('div');rip.className='ripple';
+  const r=el.getBoundingClientRect();
+  rip.style.left=(r.width/2)+'px';rip.style.top=(r.height/2)+'px';
+  el.appendChild(rip);setTimeout(()=>rip.remove(),600);
+}
+function mobileActive(el){document.querySelectorAll('.mobile-menu a').forEach(a=>a.classList.remove('active'));el.classList.add('active');}
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open');document.getElementById('burger').classList.toggle('open');}
+function smoothScroll(id){setTimeout(()=>{const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});},50);}
+
+function sendWhatsApp(){
+  const name=document.getElementById('fName').value.trim();
+  const phone=document.getElementById('fPhone').value.trim();
+  const service=document.getElementById('fService').value.trim();
+  const notes=document.getElementById('fNotes').value.trim();
+  const isEn=document.body.classList.contains('en');
+  if(!name||!phone||!service){alert(isEn?'Please fill in all required fields.':'من فضلك أكمل جميع الحقول المطلوبة.');return;}
+  const msg=isEn
+    ?`🦷 *New Appointment Request - Delta Dental Center*\n\n👤 *Name:* ${name}\n📞 *Phone:* ${phone}\n🏥 *Service:* ${service}${notes?'\n📝 *Notes:* '+notes:''}\n\n_Sent from the website_`
+    :`🦷 *طلب حجز جديد - مركز الدلتا لطب الأسنان*\n\n👤 *الاسم:* ${name}\n📞 *الهاتف:* ${phone}\n🏥 *الخدمة:* ${service}${notes?'\n📝 *ملاحظات:* '+notes:''}\n\n_أُرسل من الموقع الإلكتروني_`;
+  window.open('https://wa.me/201113312337?text='+encodeURIComponent(msg),'_blank');
 }
 
-function mobileActive(el) {
-  document.querySelectorAll('.mobile-menu a').forEach(a=>a.classList.remove('active'));
-  el.classList.add('active');
+const blogData={
+  ar:[
+    {img:'national-cancer-institute-7K6vUxfxM24-unsplash.jpg',tag:'نصائح يومية',title:'5 عادات يومية لأسنان أكثر صحة وإشراقاً',tips:[{title:'فرشاة أسنانك مرتين يومياً',desc:'استخدم فرشاة ناعمة ومعجون يحتوي على الفلورايد، وافرش لمدة دقيقتين في الصباح وقبل النوم.'},{title:'استخدم خيط الأسنان يومياً',desc:'يزيل خيط الأسنان البلاك والبكتيريا من بين الأسنان حيث لا تصل الفرشاة، مما يمنع التسوس وأمراض اللثة.'},{title:'اشرب الماء بكثرة',desc:'الماء يغسل بقايا الطعام والبكتيريا، ويحافظ على رطوبة الفم، وهو أفضل مشروب لصحة أسنانك.'},{title:'قلل السكريات والمشروبات الغازية',desc:'السكر يغذي البكتيريا التي تسبب التسوس. حاول استبدال العصائر والمشروبات الغازية بالماء أو الحليب.'},{title:'زر طبيب أسنانك كل 6 أشهر',desc:'الكشف الدوري يكتشف المشاكل مبكراً قبل أن تتفاقم، ويشمل تنظيف احترافياً يزيل الجير الذي لا تستطيع إزالته في المنزل.'}]},
+    {img:'geniova-technologies-irPpXQF5bSI-unsplash.jpg',tag:'تقويم الأسنان',title:'الفينير الشفاف مقابل التقويم التقليدي: أيهما أفضل؟',tips:[{title:'التقويم الشفاف (Invisalign)',desc:'شفاف وغير مرئي، يمكن إزالته عند الأكل والتنظيف، ومريح أكثر ويحتاج زيارات أقل للطبيب.'},{title:'التقويم التقليدي (المعدني)',desc:'أكثر فعالية في علاج الحالات المعقدة، أرخص تكلفة، ولا يعتمد على التزام المريض بارتدائه.'},{title:'المدة الزمنية',desc:'التقويم الشفاف عادةً 6-18 شهراً للحالات البسيطة، بينما التقليدي يمتد من 18 شهراً إلى 3 سنوات حسب الحالة.'},{title:'التكلفة',desc:'التقويم الشفاف أغلى عموماً من التقليدي، لكن الفرق يتفاوت حسب المركز الطبي والحالة المطلوب علاجها.'},{title:'الاختيار المناسب لك',desc:'استشر طبيبك المتخصص لتحديد الأنسب لحالتك. في مركز الدلتا يقدم د. عبدالله خليل استشارة شاملة ومجانية.'}]},
+    {img:'vantage-point-photographers-Rx3hQk-d6F8-unsplash.jpg',tag:'أسنان الأطفال',title:'دليل الآباء لحماية أسنان أطفالهم من التسوس',tips:[{title:'ابدأ مبكراً بتنظيف الفم',desc:'نظّف لثة طفلك بقطعة قماش مبللة قبل ظهور الأسنان، وابدأ باستخدام فرشاة الأسنان فور ظهور أول سنة.'},{title:'تجنب إرسال الطفل للنوم بالرضاعة',desc:'العصائر والحليب يتركان سكراً على الأسنان أثناء النوم مما يسبب ما يُعرف بـ "تسوس الرضاعة".'},{title:'علّم طفلك الفرشاة الصحيحة',desc:'اجعل التنظيف ممتعاً باستخدام فرشاة مزخرفة أو أغنية تشجيعية. الأطفال يتعلمون بالتقليد، فافرش أسنانك أمامهم.'},{title:'قلل الحلوى والمشروبات السكرية',desc:'استبدل الحلوى بفواكه طازجة واجعل الماء المشروب الأساسي. الجزر والتفاح يساعدان على تنظيف الأسنان طبيعياً.'},{title:'زيارة الطبيب قبل السنة الأولى',desc:'ابدأ بزيارة طبيب أسنان الأطفال عند ظهور أول سن أو قبل عيد الميلاد الأول على أبعد تقدير.'}]}
+  ],
+  en:[
+    {img:'national-cancer-institute-7K6vUxfxM24-unsplash.jpg',tag:'Daily Tips',title:'5 Daily Habits for Brighter and Healthier Teeth',tips:[{title:'Brush Twice a Day',desc:"Use a soft-bristled toothbrush with fluoride toothpaste. Brush for at least two minutes in the morning and before bed."},{title:'Floss Daily',desc:"Flossing removes plaque and bacteria from between teeth where your brush can't reach, preventing cavities and gum disease."},{title:'Drink Plenty of Water',desc:"Water washes away food particles and bacteria, keeps your mouth hydrated, and is the best drink for your dental health."},{title:'Reduce Sugar & Soda',desc:"Sugar feeds the bacteria that cause tooth decay. Try replacing juices and sodas with water or milk whenever possible."},{title:'Visit Your Dentist Every 6 Months',desc:"Regular checkups catch problems early and include professional cleaning to remove tartar that home brushing can't eliminate."}]},
+    {img:'geniova-technologies-irPpXQF5bSI-unsplash.jpg',tag:'Orthodontics',title:'Clear Aligners vs. Traditional Braces: Which is Best?',tips:[{title:'Clear Aligners (Invisalign)',desc:"Nearly invisible, removable for eating and cleaning, more comfortable, and require fewer clinic visits."},{title:'Traditional Metal Braces',desc:"More effective for complex cases, lower cost, and don't rely on patient compliance since they're fixed."},{title:'Treatment Duration',desc:"Clear aligners typically take 6–18 months for mild cases, while traditional braces may last 18 months to 3 years."},{title:'Cost Comparison',desc:"Clear aligners are generally more expensive than traditional braces, but the difference varies by clinic and case complexity."},{title:'Which is Right for You?',desc:"Consult your specialist. At Delta Center, Dr. Abdullah Khalil offers a comprehensive free consultation."}]},
+    {img:'vantage-point-photographers-Rx3hQk-d6F8-unsplash.jpg',tag:"Children's Teeth",title:"Parents' Guide to Preventing Cavities in Children",tips:[{title:'Start Oral Care Early',desc:"Wipe your baby's gums with a damp cloth before teeth appear, and start using a toothbrush as soon as the first tooth erupts."},{title:'Avoid Bottle Feeding Before Sleep',desc:'Juices and milk leave sugar on teeth during sleep, causing what\'s known as "baby bottle tooth decay".'},{title:'Teach Proper Brushing',desc:"Make brushing fun with a colorful toothbrush or a song. Children learn by imitation — brush your teeth in front of them!"},{title:'Limit Sweets & Sugary Drinks',desc:"Replace candy with fresh fruits and make water the primary drink. Carrots and apples actually help clean teeth naturally."},{title:'First Dental Visit Before Age 1',desc:"Schedule the first pediatric dental visit when the first tooth appears or before the first birthday at the latest."}]}
+  ]
+};
+
+function openBlog(e,idx){
+  e.preventDefault();e.stopPropagation();
+  const lang=document.body.classList.contains('en')?'en':'ar';
+  const post=blogData[lang][idx];
+  document.getElementById('bmImg').src=post.img;
+  document.getElementById('bmTag').textContent=post.tag;
+  document.getElementById('bmTitle').textContent=post.title;
+  document.getElementById('bmContent').innerHTML=post.tips.map((t,i)=>`<div class="bm-tip"><div class="bm-tip-num">${i+1}</div><div><div class="bm-tip-title">${t.title}</div><div class="bm-tip-desc">${t.desc}</div></div></div>`).join('');
+  document.getElementById('blogModal').scrollTop=0;
+  document.getElementById('blogOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
 }
+function closeBlogModal(e){if(e.target===document.getElementById('blogOverlay'))closeBlogModalDirect();}
+function closeBlogModalDirect(){document.getElementById('blogOverlay').classList.remove('open');document.body.style.overflow='';}
 
-function toggleMenu() {
-  const menu = document.getElementById('mobileMenu');
-  const burger = document.getElementById('burger');
-  menu.classList.toggle('open');
-  burger.classList.toggle('open');
-}
-
-window.addEventListener('scroll', () => {
-  document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 30);
-});
-
-document.addEventListener('click', e => {
-  const menu = document.getElementById('mobileMenu');
-  const burger = document.getElementById('burger');
-  if (menu.classList.contains('open') && !menu.contains(e.target) && !burger.contains(e.target)) {
-    menu.classList.remove('open');
-    burger.classList.remove('open');
-  }
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBlogModalDirect();});
+window.addEventListener('scroll',()=>{document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>30);},{passive:true});
+document.addEventListener('click',e=>{
+  const menu=document.getElementById('mobileMenu'),burger=document.getElementById('burger');
+  if(menu.classList.contains('open')&&!menu.contains(e.target)&&!burger.contains(e.target)){menu.classList.remove('open');burger.classList.remove('open');}
 });
